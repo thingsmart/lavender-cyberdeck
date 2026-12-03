@@ -32,6 +32,7 @@ Port di **Kali NetHunter** sullo Xiaomi Redmi Note 7 (codename **lavender**, SoC
 15. [Fork e replica su un altro setup](#15-fork-e-replica-su-un-altro-setup)
 16. [Decisioni chiave](#16-decisioni-chiave)
 17. [Licenze e attribuzioni](#17-licenze-e-attribuzioni)
+18. [Ringraziamenti](#18-ringraziamenti)
 
 ---
 
@@ -662,3 +663,15 @@ Puoi usare, modificare e ridistribuire tutto, anche per progetti tuoi: basta cit
 - ROM, recovery, NetHunter e Magisk non sono nel repository (cartelle `ROM/` e `Setup/` ignorate da git): si scaricano dalle fonti ufficiali (§4.2).
 - Il firmware `htc_9271`/`htc_7010` del modulo Magisk viene scaricato da linux-firmware al momento della build (licenza nel file `LICENCE.open-ath9k-htc-firmware` di linux-firmware).
 - Origine del progetto: [SysKrackLab](https://syskracklab.cc/guida-all-installazione-di-kali-nethunter-su-android/).
+
+---
+
+## 18. Ringraziamenti
+
+> A **@drHacker** - per aver ispirato tutto questo anni fa piantando un piccolo seme.
+>
+> Grazie al **Syskrack Lab**, per aver reso questo, il prima, il dopo ed il durante realmente affascinante, stimolante ed appagante... senza, tutto questo non avrebbe alcun senso.
+>
+> Grazie a te che sei arrivato fin qui.
+>
+> Buona sperimentazione.
