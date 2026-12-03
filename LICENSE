@@ -20,8 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----------------------------------------------------------------------------
-Scope: scripts, Dockerfiles, Magisk module sources and configuration in this
-repository. Exceptions:
-  * patches/kernel/      GPL-2.0-only (modifications to the Linux kernel), see patches/kernel/README.md
-  * documentation        CC BY 4.0, see LICENSE-DOCS.md
