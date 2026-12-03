@@ -1,0 +1,27 @@
+# ── Downloads: ROM, recovery, NetHunter, Magisk, firmware (see README §4.2) ──
+/ROM/
+/Setup/
+*.zip
+*.apk
+*.img
+*.tar.xz
+
+# ── Kernel working repo: the build uses pinned upstream + patches/kernel ──
+/Kernel/
+
+# ── Build artifacts: only the resulting config and the provenance file are versioned ──
+out-los20/*
+out-los20/.*
+!out-los20/.config
+!out-los20/BUILD_INFO.txt
+
+# ── Boot images pulled from the device by flash_nethunter.sh ──
+/backups/
+
+# ── Local tooling and editor/OS metadata ──
+/.claude/
+/agent-os/
+.planning/agent-history.json
+.planning/HANDOFF.json
+.DS_Store
+**/.DS_Store

@@ -1,0 +1,29 @@
+FROM ubuntu:22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y \
+    build-essential bc bison flex libssl-dev libncurses-dev \
+    clang-14 lld-14 llvm-14 \
+    gcc-aarch64-linux-gnu gcc-arm-linux-gnueabihf \
+    git python3 wget zip unzip ccache \
+    device-tree-compiler kmod cpio \
+    && rm -rf /var/lib/apt/lists/* \
+    && ln -sf /usr/bin/ld.lld-14 /usr/bin/ld.lld \
+    && ln -sf /usr/bin/llvm-ar-14 /usr/bin/llvm-ar \
+    && ln -sf /usr/bin/llvm-as-14 /usr/bin/llvm-as \
+    && ln -sf /usr/bin/llvm-nm-14 /usr/bin/llvm-nm \
+    && ln -sf /usr/bin/llvm-objcopy-14 /usr/bin/llvm-objcopy \
+    && ln -sf /usr/bin/llvm-objdump-14 /usr/bin/llvm-objdump \
+    && ln -sf /usr/bin/llvm-readelf-14 /usr/bin/llvm-readelf \
+    && ln -sf /usr/bin/llvm-strip-14 /usr/bin/llvm-strip
+
+ENV ARCH=arm64
+ENV SUBARCH=arm64
+ENV CLANG_TRIPLE=aarch64-linux-gnu-
+ENV CROSS_COMPILE=aarch64-linux-gnu-
+ENV CROSS_COMPILE_ARM32=arm-linux-gnueabihf-
+ENV KBUILD_BUILD_USER=nethunter
+ENV KBUILD_BUILD_HOST=lavender
+
+WORKDIR /src

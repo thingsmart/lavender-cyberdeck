@@ -1,0 +1,156 @@
+[    0.157860] qcom_glink_rpm soc:rpm-glink: failed to register early notif -22
+[    0.186508] arm-smmu 16c0000.arm,smmu-anoc2: Couldn't get clock: smmu_aggr2_noc_clk
+[    0.186757] arm-smmu 5100000.arm,smmu-lpass_q6: Couldn't get clock: lpass_q6_smmu_clk
+[    0.187044] arm-smmu cd00000.arm,smmu-mmss: Couldn't get clock: mmss_mnoc_ahb_clk
+[    0.187160] arm-smmu 5040000.arm,smmu-kgsl: Couldn't get clock: gcc_gpu_cfg_ahb_clk
+[    0.187378] arm-smmu 5180000.arm,smmu-turing_q6: Couldn't get clock: turing_q6_smmu_clk
+[    0.187861] Error: Driver 'arm-smmu' is already registered, aborting...
+[    0.191215] i2c-msm-v2 c175000.i2c: error on clk_get(core_clk):-517
+[    0.191232] i2c-msm-v2 c175000.i2c: error probe() failed with err:-517
+[    0.191427] i2c-msm-v2 c176000.i2c: error on clk_get(core_clk):-517
+[    0.191441] i2c-msm-v2 c176000.i2c: error probe() failed with err:-517
+[    0.191653] i2c-msm-v2 c1b6000.i2c: error on clk_get(core_clk):-517
+[    0.191666] i2c-msm-v2 c1b6000.i2c: error probe() failed with err:-517
+[    0.202257] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.202274] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.204201] pcie:pcie_init.
+[    0.232660] arm-smmu 5100000.arm,smmu-lpass_q6: Couldn't get clock: lpass_q6_smmu_clk
+[    0.233030] arm-smmu cd00000.arm,smmu-mmss: Couldn't get clock: mmss_mnoc_ahb_clk
+[    0.233216] arm-smmu 5040000.arm,smmu-kgsl: Couldn't get clock: gcc_gpu_cfg_ahb_clk
+[    0.233498] arm-smmu 5180000.arm,smmu-turing_q6: Couldn't get clock: turing_q6_smmu_clk
+[    0.233770] i2c-msm-v2 c175000.i2c: error on clk_get(core_clk):-517
+[    0.233784] i2c-msm-v2 c175000.i2c: error probe() failed with err:-517
+[    0.234032] i2c-msm-v2 c176000.i2c: error on clk_get(core_clk):-517
+[    0.234046] i2c-msm-v2 c176000.i2c: error probe() failed with err:-517
+[    0.234317] i2c-msm-v2 c1b6000.i2c: error on clk_get(core_clk):-517
+[    0.234329] i2c-msm-v2 c1b6000.i2c: error probe() failed with err:-517
+[    0.234567] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.234578] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.251839] Registered GCC clocks
+[    0.309558] mmcc-sdm660 c8c0000.clock-controller: Registered MMSS clocks
+[    0.325814] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.326294] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.327058] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.327506] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.328107] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.328616] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.329517] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.329541] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.336797] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.336803] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.340031] msm_bus_fabric_init_driver
+[    0.343050] msm_bus_dev_init_qos: Skipping QOS init for 1
+[    0.343075] msm_bus_dev_init_qos: Skipping QOS init for 727
+[    0.343083] msm_bus_dev_init_qos: Skipping QOS init for 728
+[    0.346128] ipa ipa2_uc_state_check:288 uC interface not initialized
+[    0.346137] ipa ipa_sps_irq_control_all:957 EP (2) not allocated.
+[    0.346141] ipa ipa_sps_irq_control_all:957 EP (5) not allocated.
+[    0.351563] ipa_wq_repl_rx dma map fail (____ptrval____) for (____ptrval____) sys=(____ptrval____)
+[    0.351584] ipa ipa_replenish_rx_cache:2107 dma_map_single failure (____ptrval____) for (____ptrval____)
+[    0.352280] ipa ipa_send_one:320 dma_map_single failed
+[    0.352286] ipa ipa_send_cmd:667 fail to send immediate command
+[    0.352291] ipa __ipa_commit_rt_v2:823 fail to send immediate command
+[    0.352298] ipa ipa2_get_rt_tbl:1508 fail to commit RT tbl
+[    0.352660] ipa ipa_send:445 dma_map_single failed for sps xfr buff
+[    0.352666] ipa ipa_send_cmd:682 fail to send multiple immediate command set
+[    0.352670] ipa __ipa_commit_flt_v2:975 fail to send immediate command
+[    0.352924] ipa ipa_init:4180 fail to setup dummy filter rules
+[    0.353222] ipa ipa_send:445 dma_map_single failed for sps xfr buff
+[    0.353229] ipa ipa_tag_process:4649 failed to send TAG packets -14
+[    0.353236] ipa ipa_disable_data_path:82 tag process timeout, client:2 err:-12
+[    0.353242] IPA: unrecoverable error has occurred, asserting
+[    0.353301] Kernel BUG at ipa_assert+0x14/0x18 [verbose debug info unavailable]
+[    0.353308] Internal error: Oops - BUG: 0 [#1] PREEMPT SMP
+[    0.353314] Modules linked in:
+[    0.353319] Process kworker/6:0 (pid: 58, stack limit = 0x(____ptrval____))
+[    0.353327] CPU: 6 PID: 58 Comm: kworker/6:0 Tainted: G        W         4.19.325-cip124-st8-SouthWest-v3.18.2 #3
+[    0.353332] Hardware name: Qualcomm Technologies, Inc. SDM 660 PM660 + PM660L MTP F7A overlay (DT)
+[    0.353338] Workqueue: events deferred_probe_work_func
+[    0.353343] pstate: 60000005 (nZCv daif -PAN -UAO)
+[    0.353348] pc : ipa_assert+0x14/0x18
+[    0.353353] lr : ipa_assert+0x14/0x18
+[    0.353357] sp : ffffe353f9613390
+[    0.353360] x29: ffffe353f9613390 x28: 00000000ffffffff 
+[    0.353365] x27: 0000000000000101 x26: 0000000000000001 
+[    0.353370] x25: ffff2e0ba1eae000 x24: ffff2e0ba0b42210 
+[    0.353375] x23: ffff2e0ba1eae000 x22: 00000000fffffff4 
+[    0.353379] x21: 0000000000000002 x20: ffffe353f7e98000 
+[    0.353383] x19: 0000000000000002 x18: ffffffffffffffff 
+[    0.353387] x17: 0000000000003920 x16: 0000000000003838 
+[    0.353392] x15: ffff2e0c21cf0c8f x14: 0000000000000006 
+[    0.353396] x13: ffff2e0ba1cf0c97 x12: ffff2e0ba1ad0520 
+[    0.353400] x11: ffff2e0ba1cf0b18 x10: ffff2e0ba1cf3000 
+[    0.353405] x9 : 00000000000563da x8 : ffffe353f96130f8 
+[    0.353409] x7 : 0000000000000000 x6 : 00000000000001d0 
+[    0.353413] x5 : 0000000000000000 x4 : 0000000000000000 
+[    0.353417] x3 : 0000000000000000 x2 : 0000000000000000 
+[    0.353422] x1 : ffff2e0ba168c000 x0 : 0000000000000030 
+[    0.353426] 
+[    0.353426] SP: 0xffffe353f9613310:
+[    0.353430] 3310  a0b42210 ffff2e0b a1eae000 ffff2e0b 00000001 00000000 00000101 00000000
+[    0.353437] 3330  ffffffff 00000000 f9613390 ffffe353 a1133644 ffff2e0b f9613390 ffffe353
+[    0.353444] 3350  a1133644 ffff2e0b 60000005 00000000 00000000 00000000 00000000 00000000
+[    0.353451] 3370  ffffffff ffffffff 00000000 00000000 f9613390 ffffe353 a1133644 ffff2e0b
+[    0.353457] 3390  f96133c0 ffffe353 a0b5815c ffff2e0b 00000001 00000000 00000000 00000000
+[    0.353464] 33b0  00000000 00000001 a9262300 4633343b f9613430 ffffe353 a0b55818 ffff2e0b
+[    0.353470] 33d0  0000003e 00000000 00000002 00000000 f7e98000 ffffe353 00000002 00000000
+[    0.353477] 33f0  00000000 00000000 a0b55b58 ffff2e0b f9613450 ffffe353 ffffffc8 00000000
+[    0.353483] Call trace:
+[    0.353489]  ipa_assert+0x14/0x18
+[    0.353497]  ipa_disable_data_path+0x16c/0x180
+[    0.353502]  ipa2_teardown_sys_pipe+0x88/0x950
+[    0.353506]  ipa_init.constprop.0+0x1540/0x1d40
+[    0.353510]  ipa_plat_drv_probe+0x680/0xb80
+[    0.353515]  ipa_generic_plat_drv_probe+0x48/0x110
+[    0.353520]  platform_drv_probe+0x50/0xb0
+[    0.353524]  really_probe+0x3c4/0x550
+[    0.353528]  driver_probe_device+0x54/0xf0
+[    0.353533]  __device_attach_driver+0xc8/0x150
+[    0.353538]  bus_for_each_drv+0x7c/0xe0
+[    0.353542]  device_initial_probe+0x11c/0x1b0
+[    0.353547]  bus_probe_device+0xa4/0xb0
+[    0.353551]  device_add+0x4d0/0x860
+[    0.353555]  of_device_add+0x4c/0x60
+[    0.353560]  of_platform_device_create_pdata+0xac/0x110
+[    0.353564]  of_platform_bus_create.part.0+0x24c/0x3d0
+[    0.353568]  of_platform_populate+0xa0/0x120
+[    0.353572]  ipa_plat_drv_probe+0x9cc/0xb80
+[    0.353577]  ipa_generic_plat_drv_probe+0x48/0x110
+[    0.353581]  platform_drv_probe+0x50/0xb0
+[    0.353586]  really_probe+0x3c4/0x550
+[    0.353590]  driver_probe_device+0x54/0xf0
+[    0.353595]  __device_attach_driver+0xc8/0x150
+[    0.353599]  bus_for_each_drv+0x7c/0xe0
+[    0.353603]  device_initial_probe+0x11c/0x1b0
+[    0.353607]  bus_probe_device+0xa4/0xb0
+[    0.353611]  deferred_probe_work_func+0x64/0xc0
+[    0.353616]  process_one_work+0x224/0x3d0
+[    0.353620]  worker_thread+0x2e0/0x600
+[    0.353625]  kthread+0x140/0x160
+[    0.353630]  ret_from_fork+0x10/0x1c
+[    0.353636] Code: b0002780 913de000 910003fd 97ffbb8d (d4210000) 
+[    0.353642] ---[ end trace b83eb891f2f7d06a ]---
+[    0.353648] Kernel panic - not syncing: Fatal exception
+[    0.353664] SMP: stopping secondary CPUs
+[    0.353721] cpr3_panic_callback: PWR_CPRH_STATUS[0x179cbaa4] = 0x0010e307
+[    0.353738] cpr3_panic_callback: APCLUS0_L2_SAW4_PMIC_STS[0x17912c18] = 0x0004038c
+[    0.353765] cpr3_panic_callback: PERF_CPRH_STATUS[0x179c7aa4] = 0x0018eb05
+[    0.353784] cpr3_panic_callback: APCLUS1_L2_SAW4_PMIC_STS[0x17812c18] = 0x000403ac
+[    0.353819] clk_osm_panic_callback: WDOG_DOMAIN_PSTATE_STATUS_0=0x00000000
+[    0.353835] clk_osm_panic_callback: WDOG_PROGRAM_COUNTER_0=0x00000000
+[    0.353862] clk_osm_panic_callback: APM_STATUS_0=0xff000303
+[    0.353883] clk_osm_panic_callback: WDOG_DOMAIN_PSTATE_STATUS_1=0x00000000
+[    0.353904] clk_osm_panic_callback: WDOG_PROGRAM_COUNTER_1=0x00000000
+[    0.353922] clk_osm_panic_callback: APM_STATUS_1=0x1f000003
+[    0.353970] ipa ipa2_active_clients_panic_notifier:304 
+[    0.353970] ---- Active Clients Table ----
+[    0.353970] PROXY_CLK_VOTE                           1   SPECIAL
+[    0.353970] IPA_CLIENT_APPS_LAN_CONS                 1   ENDPOINT
+[    0.353970] 
+[    0.353970] Total active clients count: 2
+[    0.354003] Rebooting in 5 seconds..
+[    5.354504] SMP: stopping secondary CPUs
+[    5.354535] Going down for restart now
+[    5.355188] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660l@2:qcom,power-on@800: PMIC@SID2: configuring PON for reset
+[    5.356310] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660l@2:qcom,power-on@800: PMIC@SID2: configuring PON for reset
+[    5.357141] Causing a watchdog bite!

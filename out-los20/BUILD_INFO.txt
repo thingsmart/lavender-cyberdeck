@@ -1,0 +1,12 @@
+kernel.release: 4.19.325-cip124-st8-SouthWest-v3.18.2
+base:           https://github.com/pix106/android_kernel_xiaomi_southwest-4.19 @ 14aecc1db036ed0a442bd7671d2559f69ac591ba
+patches:        stamp d00a448299d6c71d
+  dbb112544 mmc: sdhci-msm: treat missing core_reset as optional
+  b88bb7cdf lavender: boot on Android 14 dynamic-partition ROMs (crDroid 14)
+  b0fe2edc9 printk: fix inverted userspace kmsg filter
+  7525f953f nfs: restore 4.19 filler_t signature for readpage_async_filler
+  a003a0347 fix(01-03): enable CONFIG_MSM_PIL_MSS_QDSP6V5 for ADSP subsystem
+fragment:       sha256 6498343ff6060754
+toolchain:      aarch64-linux-gnu-gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Image.gz-dtb:   sha256 b4d1dccd38148c1c839a9a77867204c7a703873e6ee435b23f441c54ce592eb3
+built:          2026-12-03T01:04:13Z

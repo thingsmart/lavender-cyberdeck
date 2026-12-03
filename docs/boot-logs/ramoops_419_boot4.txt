@@ -1,0 +1,1470 @@
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x51af8014]
+[    0.000000] Linux version 4.19.325-cip124-st8-SouthWest-v3.18.2 (nethunter@lavender) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3), GNU ld (GNU Binutils for Ubuntu) 2.38) #4 SMP PREEMPT Mon Nov 30 23:45:55 UTC 2026
+[    0.000000] Machine model: Qualcomm Technologies, Inc. SDM 660 PM660 + PM660L MTP F7A overlay
+[    0.000000] debug: ignoring loglevel setting.
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fe800000, size 20 MiB
+[    0.000000] OF: reserved mem: initialized node qseecom_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fe000000, size 8 MiB
+[    0.000000] OF: reserved mem: initialized node adsp_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000fd000000, size 16 MiB
+[    0.000000] OF: reserved mem: initialized node qseecom_ta_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x000000009cc00000, size 8 MiB
+[    0.000000] OF: reserved mem: initialized node venus_fw_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000f5000000, size 128 MiB
+[    0.000000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000b6800000, size 152 MiB
+[    0.000000] OF: reserved mem: initialized node video_region, compatible id shared-dma-pool
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000000ec400000, size 140 MiB
+[    0.000000] OF: reserved mem: initialized node secure_region, compatible id shared-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000085700000, size 1 MiB
+[    0.000000] OF: reserved mem: initialized node wlan_msa_mem@85700000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000085800000, size 8 MiB
+[    0.000000] OF: reserved mem: initialized node removed_regions@85800000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000086000000, size 2 MiB
+[    0.000000] OF: reserved mem: initialized node smem-mem@86000000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000086200000, size 45 MiB
+[    0.000000] OF: reserved mem: initialized node removed_regions@86200000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x000000008ac00000, size 126 MiB
+[    0.000000] OF: reserved mem: initialized node modem_fw_region@8ac00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000092a00000, size 30 MiB
+[    0.000000] OF: reserved mem: initialized node adsp_fw_region@92a00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000094800000, size 2 MiB
+[    0.000000] OF: reserved mem: initialized node pil_mba_region@94800000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x0000000094a00000, size 6 MiB
+[    0.000000] OF: reserved mem: initialized node cdsp_fw_region@94a00000, compatible id removed-dma-pool
+[    0.000000] Removed memory: created DMA memory pool at 0x00000000a0000000, size 4 MiB
+[    0.000000] OF: reserved mem: initialized node ramoops, compatible id removed-dma-pool
+[    0.000000] On node 0 totalpages: 984256
+[    0.000000]   DMA32 zone: 7296 pages used for memmap
+[    0.000000]   DMA32 zone: 0 pages reserved
+[    0.000000]   DMA32 zone: 466944 pages, LIFO batch:63
+[    0.000000]   Normal zone: 8083 pages used for memmap
+[    0.000000]   Normal zone: 517312 pages, LIFO batch:63
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.0 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] Did not receive the expected number of bytes from PRNG: 0
+[    0.000000] percpu: Embedded 25 pages/cpu s63960 r8192 d30248 u102400
+[    0.000000] pcpu-alloc: s63960 r8192 d30248 u102400 alloc=25*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[    0.000000] CPU features: detected: ARM erratum 845719
+[    0.000000] CPU features: kernel page table isolation disabled by kernel configuration
+[    0.000000] spectrev2 mitigation disabled by kernel configuration
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 968877
+[    0.000000] Kernel command line: cgroup_disable=pressure,memory quiet rcupdate.rcu_normal_after_boot=1 quiet noirqdebug nodebugmon rcu_nocbs=0-7 pstore.compress=none console=ttyMSM0,115200,n8 androidboot.console=ttyMSM0 earlycon=msm_serial_dm,0xc170000 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 sched_enable_hmp=1 sched_enable_power_aware=1 service_locator.enable=1 androidboot.configfs=true androidboot.usbcontroller=a800000.dwc3 usbcore.autosuspend=7 loop.max_part=16 skip_initramfs rootwait ro init=/init buildvariant=userdebug ignore_loglevel printk.devkmsg=on androidboot.verifiedbootstate=orange androidboot.keymaster=1 root=PARTUUID=REDACTED androidboot.bootdevice=c0c4000.sdhci androidboot.serialno=REDACTED androidboot.cpuid=REDACTED androidboot.dp=0x0 androidboot.baseband=msm mdss_mdp.panel=1:dsi:0:qcom,mdss_dsi_nt36672a_tianma_fhdplus_video:config0:1:none:cfg:single_dsi skip_initramfs rootwait ro init=/init androidboot.dtbo_idx=0 androidboot.dtb_idx=2 androidboot.fpsensor=fpc androidboot.secureboot=1 androidboot.hwc=Global androidboot.hwversion=1.29.0 androidboot.hwlevel=MP
+[    0.000000] IRQ lockup detection disabled
+[    0.000000] Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[    0.000000] Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.000000] software IO TLB: mapped [mem 0xe8400000-0xec400000] (64MB)
+[    0.000000] Memory: 3239640K/3937024K available (19262K kernel code, 2590K rwdata, 5776K rodata, 3456K init, 3371K bss, 214056K reserved, 483328K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU dyntick-idle grace-period acceleration is enabled.
+[    0.000000] rcu: 	RCU priority boosting: priority 1 delay 500 ms.
+[    0.000000] 	No expedited grace period (rcu_normal_after_boot).
+[    0.000000] 	Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: Distributor has no Range Selector support
+[    0.000000] GICv3: no VLPI support, no direct LPI support
+[    0.000000] rcu: 	Offload RCU callbacks from CPUs: 0-7.
+[    0.000000] arch_timer: cp15 and mmio timer(s) running at 19.20MHz (virt/virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x46d987e47, max_idle_ns: 440795202767 ns
+[    0.000009] clocksource: Switched to clocksource arch_sys_counter
+[    0.001452] Calibrating delay loop (skipped), value calculated using timer frequency.. 38.40 BogoMIPS (lpj=192000)
+[    0.001462] pid_max: default: 32768 minimum: 301
+[    0.001557] Security Framework initialized
+[    0.001566] SELinux:  Initializing.
+[    0.001672] Mount-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.001686] Mountpoint-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.002802] ASID allocator initialised with 65536 entries
+[    0.002862] rcu: Hierarchical SRCU implementation.
+[    0.005868] smp: Bringing up secondary CPUs ...
+[    0.013508] CPU features: detected: ARM erratum 858921
+[    0.013723] arch_timer: Enabling local workaround for ARM erratum 858921
+[    0.015818] arch_timer: Enabling local workaround for ARM erratum 858921
+[    0.017940] arch_timer: Enabling local workaround for ARM erratum 858921
+[    0.020038] arch_timer: Enabling local workaround for ARM erratum 858921
+[    0.020150] smp: Brought up 1 node, 8 CPUs
+[    0.020167] SMP: Total of 8 processors activated.
+[    0.020172] CPU features: detected: GIC system register CPU interface
+[    0.020176] CPU features: detected: 32-bit EL0 Support
+[    0.020180] CPU features: detected: CRC32 instructions
+[    0.020281] CPU: All CPU(s) started at EL1
+[    0.020314] alternatives: patching kernel code
+[    0.083348] Registered cp15_barrier emulation handler
+[    0.083372] Registered setend emulation handler
+[    0.083653] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.083670] futex hash table entries: 2048 (order: 5, 131072 bytes)
+[    0.107811] pinctrl core: initialized pinctrl subsystem
+[    0.107900] regulator: Failed to create debugfs directory
+[    0.108569] NET: Registered protocol family 16
+[    0.109839] audit: initializing netlink subsys (disabled)
+[    0.109970] audit: type=2000 audit(0.099:1): state=initialized audit_enabled=0 res=1
+[    0.110485] cpuidle: using governor qcom
+[    0.110636] NET: Registered protocol family 42
+[    0.111033] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.112502] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.113494] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.116606] console [pstore-1] enabled
+[    0.116680] pstore: Registered ramoops as persistent store backend
+[    0.116693] ramoops: attached 0x400000@0xa0000000, ecc: 0/0
+[    0.122263] platform soc:qcom,msm-adsprpc-mem: assigned reserved memory node adsp_region
+[    0.122627] platform soc:smem: assigned reserved memory node smem-mem@86000000
+[    0.123715] platform cce0000.qcom,venus: assigned reserved memory node venus_fw_region
+[    0.124504] platform 15700000.qcom,lpass: assigned reserved memory node adsp_fw_region@92a00000
+[    0.124690] platform 1a300000.qcom,turing: assigned reserved memory node cdsp_fw_region@94a00000
+[    0.124939] platform 4080000.qcom,mss: assigned reserved memory node modem_fw_region@8ac00000
+[    0.151311] msm_watchdog 17817000.qcom,wdt: wdog absent resource not present
+[    0.151370] spmi spmi-0: PMIC arbiter version v3 (0x30000000)
+[    0.156703] msm_watchdog 17817000.qcom,wdt: MSM Watchdog Initialized
+[    0.156888] sps:sps is ready.
+[    0.157559] gpu-sdm660 5065000.clock-controller: Registered GPU RBCPR clocks
+[    0.159004] qcom_glink_rpm soc:rpm-glink: failed to register early notif -22
+[    0.159506] qcom_smd_rpm_probe: RPM-SMD running version 0
+[    0.161327] gfx_mem_acc_corner: Bringing 0uV into 1-1uV
+[    0.161568] msm_gfx_ldo: Bringing 0uV into 400000-400000uV
+[    0.169180] gfx_stub_corner: supplied by regulator-dummy
+[    0.180185] cryptd: max_cpu_qlen set to 1000
+[    0.182010] gdsc_vfe0: supplied by gdsc_camss_top
+[    0.182161] gdsc_vfe1: supplied by gdsc_camss_top
+[    0.182320] gdsc_cpp: supplied by gdsc_camss_top
+[    0.183501] socinfo_print: v0.11, id=317, ver=1.0, raw_id=140, raw_ver=0, hw_plat=8, hw_plat_ver=65536
+[    0.183501]  accessory_chip=0, hw_plat_subtype=0, pmic_model=65563, pmic_die_revision=131072 foundry_id=3 serial_number=2566138221 num_pmics=2
+[    0.186521] arm-smmu 16c0000.arm,smmu-anoc2: Couldn't get clock: smmu_aggr2_noc_clk
+[    0.186759] arm-smmu 5100000.arm,smmu-lpass_q6: Couldn't get clock: lpass_q6_smmu_clk
+[    0.187048] arm-smmu cd00000.arm,smmu-mmss: Couldn't get clock: mmss_mnoc_ahb_clk
+[    0.187163] arm-smmu 5040000.arm,smmu-kgsl: Couldn't get clock: gcc_gpu_cfg_ahb_clk
+[    0.187380] arm-smmu 5180000.arm,smmu-turing_q6: Couldn't get clock: turing_q6_smmu_clk
+[    0.187869] Error: Driver 'arm-smmu' is already registered, aborting...
+[    0.188197] qcom,qpnp-misc 800f000.qcom,spmi:qcom,pm660@0:qcom,misc@900: probe successful
+[    0.188531] SCSI subsystem initialized
+[    0.188662] usbcore: registered new interface driver usbfs
+[    0.188703] usbcore: registered new interface driver hub
+[    0.188739] usbcore: registered new device driver usb
+[    0.188960] usb_phy_generic soc:usb_nop_phy: soc:usb_nop_phy supply vcc not found, using dummy regulator
+[    0.189565] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660@0:qcom,power-on@800: PMIC@SID0 Power-on reason: Triggered from Hard Reset and 'cold' boot
+[    0.189599] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660@0:qcom,power-on@800: PMIC@SID0: Power-off reason: Triggered from PS_HOLD (PS_HOLD/MSM Controlled Shutdown)
+[    0.189820] input: qpnp_pon as /devices/platform/soc/800f000.qcom,spmi/spmi-0/spmi0-00/800f000.qcom,spmi:qcom,pm660@0:qcom,power-on@800/input/input0
+[    0.190713] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660l@2:qcom,power-on@800: PMIC@SID2 Power-on reason: Triggered from PON1 (Secondary PMIC) and 'cold' boot
+[    0.190748] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660l@2:qcom,power-on@800: PMIC@SID2: Power-off reason: Triggered from GP1 (Keypad_Reset1)
+[    0.191279] i2c-msm-v2 c175000.i2c: error on clk_get(core_clk):-517
+[    0.191294] i2c-msm-v2 c175000.i2c: error probe() failed with err:-517
+[    0.191486] i2c-msm-v2 c176000.i2c: error on clk_get(core_clk):-517
+[    0.191499] i2c-msm-v2 c176000.i2c: error probe() failed with err:-517
+[    0.191710] i2c-msm-v2 c1b6000.i2c: error on clk_get(core_clk):-517
+[    0.191723] i2c-msm-v2 c1b6000.i2c: error probe() failed with err:-517
+[    0.191913] media: Linux media interface: v0.10
+[    0.191946] videodev: Linux video capture interface: v2.00
+[    0.194605] thermal_sys: of_parse_thermal_message board sensor: quiet_therm
+[    0.199772] platform soc:qcom,ion:qcom,ion-heap@22: assigned reserved memory node adsp_region
+[    0.199904] platform soc:qcom,ion:qcom,ion-heap@27: assigned reserved memory node qseecom_region
+[    0.200063] platform soc:qcom,ion:qcom,ion-heap@19: assigned reserved memory node qseecom_ta_region
+[    0.200194] platform soc:qcom,ion:qcom,ion-heap@10: assigned reserved memory node secure_region
+[    0.200426] platform soc:qcom,ion:qcom,ion-heap@12: assigned reserved memory node video_region
+[    0.200587] ION heap system created
+[    0.200691] ION heap adsp created at 0x00000000fe000000 with size 800000
+[    0.200704] ION heap qsecom created at 0x00000000fe800000 with size 1400000
+[    0.200715] ION heap qsecom_ta created at 0x00000000fd000000 with size 1000000
+[    0.200725] ION heap secure_display created at 0x00000000ec400000 with size 8c00000
+[    0.200734] ION heap secure_heap created
+[    0.200745] ION heap video created at 0x00000000b6800000 with size 9800000
+[    0.202038] PMIC@SID0: PM660 v2.0 options: 0, 0, 0, 0
+[    0.202178] PMIC@SID2: PM660L v2.0.1 options: 0, 0, 0, 0
+[    0.202449] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.202461] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.203811] Advanced Linux Sound Architecture Driver Initialized.
+[    0.204216] Bluetooth: Core ver 2.22
+[    0.204241] NET: Registered protocol family 31
+[    0.204251] Bluetooth: HCI device and connection manager initialized
+[    0.204264] Bluetooth: HCI socket layer initialized
+[    0.204275] Bluetooth: L2CAP socket layer initialized
+[    0.204286] Bluetooth: SCO socket layer initialized
+[    0.204308] NetLabel: Initializing
+[    0.204317] NetLabel:  domain hash size = 128
+[    0.204324] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.204379] NetLabel:  unlabeled traffic allowed by default
+[    0.204462] pcie:pcie_init.
+[    0.209352] qcom-clk-smd-rpm soc:qcom,rpmcc: Registered RPM clocks
+[    0.210637] pm660_s4: Bringing 1uV into 1805000-1805000uV
+[    0.211012] pm660_s5: Bringing 1uV into 1224000-1224000uV
+[    0.211365] pm660_s6: Bringing 1uV into 504000-504000uV
+[    0.211706] pm660_l1: Bringing 1uV into 1150000-1150000uV
+[    0.212051] pm660_l2: Bringing 1uV into 950000-950000uV
+[    0.212393] pm660_l3: Bringing 1uV into 950000-950000uV
+[    0.212737] pm660_l5: Bringing 1uV into 525000-525000uV
+[    0.213078] pm660_l6: Bringing 1uV into 1200000-1200000uV
+[    0.213349] pm660_l6_pin_ctrl: Bringing 1uV into 1200000-1200000uV
+[    0.213691] pm660_l7: Bringing 1uV into 1200000-1200000uV
+[    0.214035] pm660_l8: Bringing 1uV into 1750000-1750000uV
+[    0.214393] pm660_l9: Bringing 1uV into 1750000-1750000uV
+[    0.214661] pm660_l9_pin_ctrl: Bringing 1uV into 1750000-1750000uV
+[    0.215014] pm660_l10: Bringing 1uV into 1780000-1780000uV
+[    0.215525] pm660_l11: Bringing 1uV into 1780000-1780000uV
+[    0.215879] pm660_l12: Bringing 1uV into 1780000-1780000uV
+[    0.216235] pm660_l13: Bringing 1uV into 1780000-1780000uV
+[    0.216583] pm660_l14: Bringing 1uV into 1710000-1710000uV
+[    0.216932] pm660_l15: Bringing 1uV into 1650000-1650000uV
+[    0.217285] pm660_l16: Bringing 1uV into 2800000-2800000uV
+[    0.218023] pm660_l17: Bringing 1uV into 1650000-1650000uV
+[    0.218379] pm660_l19: Bringing 1uV into 3200000-3200000uV
+[    0.218659] pm660_l19_pin_ctrl: Bringing 1uV into 3200000-3200000uV
+[    0.219004] pm660l_s1: Bringing 1uV into 1125000-1125000uV
+[    0.219354] pm660l_s2: Bringing 1uV into 1050000-1050000uV
+[    0.219703] pm660l_s3_level: Bringing 1uV into 16-16uV
+[    0.219994] pm660l_s3_floor_level: Bringing 1uV into 16-16uV
+[    0.220404] pm660l_s3_level_ao: Bringing 1uV into 16-16uV
+[    0.220904] pm660l_s5_level: Bringing 1uV into 16-16uV
+[    0.221194] pm660l_s5_floor_level: Bringing 1uV into 16-16uV
+[    0.221574] pm660l_s5_level_ao: Bringing 1uV into 16-16uV
+[    0.221937] pm660l_l1: Bringing 1uV into 800000-800000uV
+[    0.222297] pm660l_l2: Bringing 1uV into 350000-350000uV
+[    0.222659] pm660l_l3: Bringing 1uV into 1710000-1710000uV
+[    0.223451] pm660l_l4: Bringing 1uV into 1700000-1700000uV
+[    0.223818] pm660l_l5: Bringing 1uV into 1721000-1721000uV
+[    0.224171] pm660l_l6: Bringing 1uV into 1700000-1700000uV
+[    0.224540] pm660l_l7: Bringing 1uV into 2700000-2700000uV
+[    0.224670] pm660l_l7: supplied by pm660_l10
+[    0.224923] pm660l_l8: Bringing 1uV into 3200000-3200000uV
+[    0.225287] pm660l_l9_level: Bringing 1uV into 16-16uV
+[    0.225586] pm660l_l9_floor_level: Bringing 1uV into 16-16uV
+[    0.226362] pm660l_l10_level: Bringing 1uV into 16-16uV
+[    0.226664] pm660l_l10_floor_level: Bringing 1uV into 16-16uV
+[    0.227119] pm660l_bob: Bringing 1uV into 3300000-3300000uV
+[    0.227420] pm660l_bob_pin1: Bringing 1uV into 3300000-3300000uV
+[    0.227520] cam_avdd_gpio_regulator: supplied by pm660l_bob
+[    0.227554] cam_rear_avdd_gpio_regulator: supplied by pm660l_bob
+[    0.227761] pm660l_bob_pin2: Bringing 1uV into 3300000-3300000uV
+[    0.228026] pm660l_bob_pin3: Bringing 1uV into 3300000-3300000uV
+[    0.229314] LCDB: qpnp_lcdb_regulator_probe: LCDB module successfully registered! lcdb_en=1 ldo_voltage=5400mV ncp_voltage=5400mV bst_voltage=5500mV
+[    0.229755] arm-smmu 16c0000.arm,smmu-anoc2: 	non-coherent table walk
+[    0.229770] arm-smmu 16c0000.arm,smmu-anoc2: 	(IDR0.CTTW overridden by FW configuration)
+[    0.229783] arm-smmu 16c0000.arm,smmu-anoc2: 	stream matching with 6 register groups
+[    0.233370] arm-smmu 5100000.arm,smmu-lpass_q6: Couldn't get clock: lpass_q6_smmu_clk
+[    0.233735] arm-smmu cd00000.arm,smmu-mmss: Couldn't get clock: mmss_mnoc_ahb_clk
+[    0.233915] arm-smmu 5040000.arm,smmu-kgsl: Couldn't get clock: gcc_gpu_cfg_ahb_clk
+[    0.234195] arm-smmu 5180000.arm,smmu-turing_q6: Couldn't get clock: turing_q6_smmu_clk
+[    0.234471] i2c-msm-v2 c175000.i2c: error on clk_get(core_clk):-517
+[    0.234485] i2c-msm-v2 c175000.i2c: error probe() failed with err:-517
+[    0.234736] i2c-msm-v2 c176000.i2c: error on clk_get(core_clk):-517
+[    0.234749] i2c-msm-v2 c176000.i2c: error probe() failed with err:-517
+[    0.235022] i2c-msm-v2 c1b6000.i2c: error on clk_get(core_clk):-517
+[    0.235035] i2c-msm-v2 c1b6000.i2c: error probe() failed with err:-517
+[    0.235272] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.235283] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.252551] Registered GCC clocks
+[    0.310218] mmcc-sdm660 c8c0000.clock-controller: Registered MMSS clocks
+[    0.311519] cpr4_sdm660_mmss_read_fuse_data: gfx_corner: CPR fusing revision = 0
+[    0.311853] cpr4_sdm660_mmss_calculate_open_loop_voltages: gfx_corner: fuse_corner[0] open-loop= 585000 uV
+[    0.311876] cpr4_sdm660_mmss_calculate_open_loop_voltages: gfx_corner: fuse_corner[1] open-loop= 645000 uV
+[    0.311895] cpr4_sdm660_mmss_calculate_open_loop_voltages: gfx_corner: fuse_corner[2] open-loop= 725000 uV
+[    0.311914] cpr4_sdm660_mmss_calculate_open_loop_voltages: gfx_corner: fuse_corner[3] open-loop= 790000 uV
+[    0.311932] cpr4_sdm660_mmss_calculate_open_loop_voltages: gfx_corner: fuse_corner[4] open-loop= 870000 uV
+[    0.311949] cpr4_sdm660_mmss_calculate_open_loop_voltages: gfx_corner: fuse_corner[5] open-loop= 925000 uV
+[    0.312210] cpr3_regulator_init_ctrl: gfx: Default CPR mode = open-loop
+[    0.313086] cprh_kbss_read_fuse_data: apc0_pwrcl_corner: speed bin = 1
+[    0.313121] cprh_sdm660_kbss_read_fuse_data: apc0_pwrcl_corner: CPR fusing revision = 2
+[    0.313241] cprh_kbss_calculate_open_loop_voltages: apc0_pwrcl_corner: fused   LowSVS: open-loop= 614000 uV
+[    0.313262] cprh_kbss_calculate_open_loop_voltages: apc0_pwrcl_corner: fused      SVS: open-loop= 644000 uV
+[    0.313280] cprh_kbss_calculate_open_loop_voltages: apc0_pwrcl_corner: fused  SVSPLUS: open-loop= 688000 uV
+[    0.313298] cprh_kbss_calculate_open_loop_voltages: apc0_pwrcl_corner: fused      NOM: open-loop= 768000 uV
+[    0.313315] cprh_kbss_calculate_open_loop_voltages: apc0_pwrcl_corner: fused TURBO_L1: open-loop= 918000 uV
+[    0.313401] cprh_kbss_calculate_target_quotients: apc0_pwrcl_corner: fused   LowSVS: quot[ 7]= 358
+[    0.313423] cprh_kbss_calculate_target_quotients: apc0_pwrcl_corner: fused      SVS: quot[ 7]= 410, quot_offset[ 7]=  50
+[    0.313444] cprh_kbss_calculate_target_quotients: apc0_pwrcl_corner: fused  SVSPLUS: quot[ 7]= 481, quot_offset[ 7]=  70
+[    0.313464] cprh_kbss_calculate_target_quotients: apc0_pwrcl_corner: fused      NOM: quot[ 7]= 622, quot_offset[ 7]= 140
+[    0.313483] cprh_kbss_calculate_target_quotients: apc0_pwrcl_corner: fused TURBO_L1: quot[ 7]= 854, quot_offset[ 7]= 230
+[    0.313961] cpr3_regulator_init_ctrl: apc0: Default CPR mode = full HW closed-loop
+[    0.314567] cprh_kbss_read_fuse_data: apc1_perfcl_corner: speed bin = 1
+[    0.314601] cprh_sdm660_kbss_read_fuse_data: apc1_perfcl_corner: CPR fusing revision = 2
+[    0.314718] cprh_kbss_calculate_open_loop_voltages: apc1_perfcl_corner: fused      SVS: open-loop= 674000 uV
+[    0.314739] cprh_kbss_calculate_open_loop_voltages: apc1_perfcl_corner: fused  SVSPLUS: open-loop= 728000 uV
+[    0.314757] cprh_kbss_calculate_open_loop_voltages: apc1_perfcl_corner: fused      NOM: open-loop= 788000 uV
+[    0.314776] cprh_kbss_calculate_open_loop_voltages: apc1_perfcl_corner: fused    TURBO: open-loop= 898000 uV
+[    0.314793] cprh_kbss_calculate_open_loop_voltages: apc1_perfcl_corner: fused TURBO_L2: open-loop= 938000 uV
+[    0.314875] cprh_kbss_calculate_target_quotients: apc1_perfcl_corner: fused      SVS: quot[ 7]= 545
+[    0.314896] cprh_kbss_calculate_target_quotients: apc1_perfcl_corner: fused  SVSPLUS: quot[ 7]= 654, quot_offset[ 7]= 105
+[    0.314917] cprh_kbss_calculate_target_quotients: apc1_perfcl_corner: fused      NOM: quot[ 7]= 781, quot_offset[ 7]= 125
+[    0.314937] cprh_kbss_calculate_target_quotients: apc1_perfcl_corner: fused    TURBO: quot[ 7]= 982, quot_offset[ 7]= 200
+[    0.314957] cprh_kbss_calculate_target_quotients: apc1_perfcl_corner: fused TURBO_L2: quot[ 7]=1056, quot_offset[ 7]=  70
+[    0.315404] cpr3_regulator_init_ctrl: apc1: Default CPR mode = full HW closed-loop
+[    0.317409] arm-smmu 5100000.arm,smmu-lpass_q6: 	non-coherent table walk
+[    0.317450] arm-smmu 5100000.arm,smmu-lpass_q6: 	(IDR0.CTTW overridden by FW configuration)
+[    0.317476] arm-smmu 5100000.arm,smmu-lpass_q6: 	stream matching with 13 register groups
+[    0.320298] arm-smmu cd00000.arm,smmu-mmss: 	non-coherent table walk
+[    0.320328] arm-smmu cd00000.arm,smmu-mmss: 	(IDR0.CTTW overridden by FW configuration)
+[    0.320354] arm-smmu cd00000.arm,smmu-mmss: 	stream matching with 52 register groups
+[    0.322940] arm-smmu 5040000.arm,smmu-kgsl: 	non-coherent table walk
+[    0.322969] arm-smmu 5040000.arm,smmu-kgsl: 	(IDR0.CTTW overridden by FW configuration)
+[    0.322995] arm-smmu 5040000.arm,smmu-kgsl: 	stream matching with 3 register groups
+[    0.324408] arm-smmu 5180000.arm,smmu-turing_q6: 	non-coherent table walk
+[    0.324437] arm-smmu 5180000.arm,smmu-turing_q6: 	(IDR0.CTTW overridden by FW configuration)
+[    0.324464] arm-smmu 5180000.arm,smmu-turing_q6: 	stream matching with 11 register groups
+[    0.326923] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.326956] i2c-msm-v2 c175000.i2c: msm_bus_scale_register_client(mstr-id:86):0 (not a problem)
+[    0.327416] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.328188] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.328217] i2c-msm-v2 c176000.i2c: msm_bus_scale_register_client(mstr-id:86):0 (not a problem)
+[    0.328641] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.329248] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.329277] i2c-msm-v2 c1b6000.i2c: msm_bus_scale_register_client(mstr-id:84):0 (not a problem)
+[    0.329776] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.330728] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.330752] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.332437] gpucc_gfx3d_clk: set OPP pair(19200000 Hz: 1 uV) on 5000000.qcom,kgsl-3d0
+[    0.332494] gpucc_gfx3d_clk: set OPP pair(647000000 Hz: 6 uV) on 5000000.qcom,kgsl-3d0
+[    0.332523] gpucc_gfx3d_clk: set OPP pair(750000000 Hz: 7 uV) on 5000000.qcom,kgsl-3d0
+[    0.333522] gpucc-sdm660 5065000.gfx: Registered GPUCC clocks
+[    0.334144] clk-cpu-osm 179c0000.qcom,clk-cpu-660: using pwrcl speed bin 1 and pvs_ver 0
+[    0.334184] clk-cpu-osm 179c0000.qcom,clk-cpu-660: using perfcl speed bin 1 and pvs_ver 0
+[    0.336744] add_opp: Set OPP pair (300000000 Hz, 612000 uv) on cpu0
+[    0.336782] add_opp: Set OPP pair (1843200000 Hz, 912000 uv) on cpu0
+[    0.336814] add_opp: Set OPP pair (300000000 Hz, 612000 uv) on cpu1
+[    0.336845] add_opp: Set OPP pair (1843200000 Hz, 912000 uv) on cpu1
+[    0.336874] add_opp: Set OPP pair (300000000 Hz, 612000 uv) on cpu2
+[    0.336906] add_opp: Set OPP pair (1843200000 Hz, 912000 uv) on cpu2
+[    0.336932] add_opp: Set OPP pair (300000000 Hz, 612000 uv) on cpu3
+[    0.336958] add_opp: Set OPP pair (1843200000 Hz, 912000 uv) on cpu3
+[    0.336985] add_opp: Set OPP pair (300000000 Hz, 692000 uv) on cpu4
+[    0.337009] add_opp: Set OPP pair (2208000000 Hz, 960000 uv) on cpu4
+[    0.337036] add_opp: Set OPP pair (300000000 Hz, 692000 uv) on cpu5
+[    0.337060] add_opp: Set OPP pair (2208000000 Hz, 960000 uv) on cpu5
+[    0.337076] add_opp: Set OPP pair (300000000 Hz, 692000 uv) on cpu6
+[    0.337081] add_opp: Set OPP pair (2208000000 Hz, 960000 uv) on cpu6
+[    0.337087] add_opp: Set OPP pair (300000000 Hz, 692000 uv) on cpu7
+[    0.337092] add_opp: Set OPP pair (2208000000 Hz, 960000 uv) on cpu7
+[    0.337317] clk_cpu_osm_driver_probe: OSM driver initialize
+[    0.337439] gdsc_gpu_gx: supplied by gfx_corner
+[    0.337595] legacy-dt-em: Registering EM of 0-3
+[    0.337602] energy_model: pd0: EM: OPP:902400 is inefficient
+[    0.337821] legacy-dt-em: Registering EM of 4-7
+[    0.338041] cpufreq: driver msm up and running
+[    0.338094] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.338098] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.338261] clocksource: Switched to clocksource arch_sys_counter
+[    0.338333] VFS: Disk quotas dquot_6.6.0
+[    0.338356] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.339700] mdss_pll_probe: MDSS pll label = MDSS DSI 0 PLL
+[    0.339706] mdss_pll_probe: mdss_pll_probe: label=MDSS DSI 0 PLL PLL SSC enabled
+[    0.340440] dsi_pll_clock_register_14nm: Registered DSI PLL ndx=0 clocks successfully
+[    0.340475] mdss_pll_probe: MDSS pll label = MDSS DSI 1 PLL
+[    0.340481] mdss_pll_probe: mdss_pll_probe: label=MDSS DSI 1 PLL PLL SSC enabled
+[    0.341085] dsi_pll_clock_register_14nm: Registered DSI PLL ndx=1 clocks successfully
+[    0.341105] mdss_pll_probe: MDSS pll label = MDSS DP PLL
+[    0.341356] msm_bus_fabric_init_driver
+[    0.344354] msm_bus_dev_init_qos: Skipping QOS init for 1
+[    0.344380] msm_bus_dev_init_qos: Skipping QOS init for 727
+[    0.344385] msm_bus_dev_init_qos: Skipping QOS init for 728
+[    0.344407] msm_bus_device 1620000.ad-hoc-bus: Bus scaling driver probe successful
+[    0.345017] NET: Registered protocol family 2
+[    0.345122] IP idents hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.345942] tcp_listen_portaddr_hash hash table entries: 2048 (order: 3, 32768 bytes)
+[    0.345965] TCP established hash table entries: 32768 (order: 6, 262144 bytes)
+[    0.346033] TCP bind hash table entries: 32768 (order: 7, 524288 bytes)
+[    0.346185] TCP: Hash tables configured (established 32768 bind 32768)
+[    0.346241] UDP hash table entries: 2048 (order: 4, 65536 bytes)
+[    0.346274] UDP-Lite hash table entries: 2048 (order: 4, 65536 bytes)
+[    0.346353] NET: Registered protocol family 1
+[    0.346648] RPC: Registered named UNIX socket transport module.
+[    0.346653] RPC: Registered udp transport module.
+[    0.346656] RPC: Registered tcp transport module.
+[    0.346659] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.346856] PCI: CLS 0 bytes, default 64
+[    0.347183] IPA smmu_info.s1_bypass=1 smmu_info.fast_map=0
+[    0.347493] iommu: Adding device 14780000.qcom,ipa:ipa_smmu_ap to group 0
+[    0.347549] ipa ipa2_uc_state_check:288 uC interface not initialized
+[    0.347556] ipa ipa_sps_irq_control_all:957 EP (2) not allocated.
+[    0.347559] ipa ipa_sps_irq_control_all:957 EP (5) not allocated.
+[    0.348941] sps:BAM 0x0000000014784000 is registered.
+[    0.349859] sps:BAM 0x0000000014784000 (va:0x(____ptrval____)) enabled: ver:0x27, number of pipes:20
+[    0.362363] IPA driver initialization was successful.
+[    0.362954] iommu: Adding device 14780000.qcom,ipa:ipa_smmu_uc to group 1
+[    0.364423] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.370309] Initialise system trusted keyrings
+[    0.370473] workingset: timestamp_bits=61 max_order=20 bucket_order=0
+[    0.376765] NFS: Registering the id_resolver key type
+[    0.376803] Key type id_resolver registered
+[    0.376809] Key type id_legacy registered
+[    0.376823] Installing knfsd (copyright (C) 1996 okir@monad.swb.de).
+[    0.377000] ntfs: driver 2.1.32 [Flags: R/W].
+[    0.377190] fuse init (API version 7.27)
+[    0.385221] Key type asymmetric registered
+[    0.385232] Asymmetric key parser 'x509' registered
+[    0.385270] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 244)
+[    0.385280] io scheduler mq-deadline registered
+[    0.385288] io scheduler kyber registered
+[    0.385418] io scheduler bfq registered
+[    0.392700] msm_mdss_get_res_byname: 'vbif_nrt_phys' resource not found
+[    0.392722] mdss_mdp_probe+0x1ec/0x1520->msm_dss_ioremap_byname: 'vbif_nrt_phys' msm_mdss_get_res_byname failed
+[    0.393328] mdss_mdp_irq_clk_setup: unable to get core gdsc regulator
+[    0.393502] mdss_mdp_irq_clk_register: unable to get clk: bimc_clk
+[    0.394524] No change in context(0==0), skip
+[    0.396138] mdss_mdp_probe: mdss version = 0x30020000, bootloader display is on, num 1, intf_sel=0x00000100
+[    0.397784] iommu: Adding device c900000.qcom,mdss_mdp:qcom,smmu_mdp_unsec_cb to group 2
+[    0.398068] mdss_smmu_probe: iommu v2 domain[0] mapping and clk register successful!
+[    0.399591] iommu: Adding device c900000.qcom,mdss_mdp:qcom,smmu_mdp_sec_cb to group 3
+[    0.399821] mdss_smmu_probe: iommu v2 domain[2] mapping and clk register successful!
+[    0.401537] mdss_dsi_ctrl_probe: DSI Ctrl name = MDSS DSI CTRL->0
+[    0.401680] mdss_dsi_find_panel_of_node: cmdline:0:qcom,mdss_dsi_nt36672a_tianma_fhdplus_video:config0:1:none:cfg:single_dsi panel_name:qcom,mdss_dsi_nt36672a_tianma_fhdplus_video
+[    0.401717] mdss_dsi_panel_init: Panel Name = tianma nt36672a fhdplus video mode dsi panel
+[    0.401808] mdss_dsi_parse_split_link_settings: enable 0 sublinks-count 0 lanes per sublink 0
+[    0.401844] mdss_dsi_panel_timing_from_dt: found new timing "qcom,mdss_dsi_nt36672a_tianma_fhdplus_video" ((____ptrval____))
+[    0.401868] mdss_dsi_panel_get_dsc_cfg_np: cannot find dsc config node:config0
+[    0.401964] mdss_dsi_parse_panel_features: ulps feature enabled
+[    0.401971] mdss_dsi_parse_panel_features: ulps during suspend feature disabled
+[    0.401978] mdss_dsi_parse_dms_config: dynamic switch feature enabled: 0
+[    0.402017] dyn_fps: min = 48, max = 60
+[    0.402195] mdss_dsi_parse_ctrl_params:4408 Unable to read qcom,display-id, data=(____ptrval____),len=20
+[    0.402226] mdss_dsi_parse_gpio_params: bklt_en gpio not specified
+[    0.402236] mdss_dsi_parse_gpio_params: avdd_en gpio not specified
+[    0.402278] msm_mdss_get_res_byname: 'dsi_phy_regulator' resource not found
+[    0.402297] mdss_dsi_retrieve_ctrl_resources+0xc8/0x240->msm_dss_ioremap_byname: 'dsi_phy_regulator' msm_mdss_get_res_byname failed
+[    0.402303] mdss_dsi_retrieve_ctrl_resources: ctrl_base=(____ptrval____) ctrl_size=400 phy_base=(____ptrval____) phy_size=588
+[    0.402427] dsi_panel_device_register: Continuous splash enabled
+[    0.402484] Unable to find fb node for device: c994000.qcom,mdss_dsi_ctrl0
+[    0.402574] mdss_register_panel: adding framebuffer device c994000.qcom,mdss_dsi_ctrl0
+[    0.405210] mdss_dsi_ctrl_probe: Dsi Ctrl->0 initialized, DSI rev:0x20010000, PHY rev:0x2
+[    0.405255] mdss_dsi_ctrl_probe: DSI Ctrl name = MDSS DSI CTRL->1
+[    0.405264] mdss_dsi_pinctrl_init: failed to get pinctrl
+[    0.405269] mdss_dsi_ctrl_probe: failed to get pin resources
+[    0.405321] mdss_dsi_find_panel_of_node: cmdline:0:qcom,mdss_dsi_nt36672a_tianma_fhdplus_video:config0:1:none:cfg:single_dsi panel_name:none
+[    0.405328] mdss_dsi_config_panel: can't find panel node 0:qcom,mdss_dsi_nt36672a_tianma_fhdplus_video:config0:1:none:cfg:single_dsi
+[    0.405333] mdss_dsi_ctrl_probe: panel configuration failed
+[    0.405357] mdss_dsi_ctrl: probe of c996000.qcom,mdss_dsi_ctrl1 failed with error -22
+[    0.405379] mdss_dsi_status_init: DSI status check interval:1000
+[    0.406627] mdss_register_panel: adding framebuffer device soc:qcom,mdss_wb_panel
+[    0.407173] mdss_fb_probe: fb0: split_mode:0 left:0 right:0
+[    0.407270] mdss_fb_register: FrameBuffer[0] 1080x2340 registered successfully!
+[    0.407557] mdss_fb_probe: fb1: split_mode:0 left:0 right:0
+[    0.407621] mdss_fb_register: FrameBuffer[1] 640x480 registered successfully!
+[    0.407679] mdss_mdp_splash_parse_dt: splash mem child node is not present
+[    0.408577] qcom-sps-dma c144000.qcom,sps-dma: dma_async_device_register: device has no channels!
+[    0.408632] qcom-sps-dma c184000.qcom,sps-dma: dma_async_device_register: device has no channels!
+[    0.410931] pil-q6v5-mss 4080000.qcom,mss: No pas_id found.
+[    0.410966] minidump-id not found for modem
+[    0.411128] platform 4080000.qcom,mss:qcom,mba-mem@0: assigned reserved memory node pil_mba_region@94800000
+[    0.411686] pil-q6v5-mss 4080000.qcom,mss: for modem segments only will be dumped.
+[    0.411793] pil-q6v5-mss 4080000.qcom,mss: for md_modem segments only will be dumped.
+[    0.412671] minidump-id not found for venus
+[    0.412717] subsys-pil-tz cce0000.qcom,venus: for venus segments only will be dumped.
+[    0.412770] subsys-pil-tz cce0000.qcom,venus: for md_venus segments only will be dumped.
+[    0.412989] minidump-id not found for adsp
+[    0.413080] subsys-pil-tz 15700000.qcom,lpass: for adsp segments only will be dumped.
+[    0.413125] subsys-pil-tz 15700000.qcom,lpass: for md_adsp segments only will be dumped.
+[    0.413500] minidump-id not found for cdsp
+[    0.413583] subsys-pil-tz 1a300000.qcom,turing: for cdsp segments only will be dumped.
+[    0.413631] subsys-pil-tz 1a300000.qcom,turing: for md_cdsp segments only will be dumped.
+[    0.413998] minidump-id not found for a512_zap
+[    0.414034] subsys-pil-tz soc:qcom,kgsl-hyp: for a512_zap segments only will be dumped.
+[    0.414083] subsys-pil-tz soc:qcom,kgsl-hyp: for md_a512_zap segments only will be dumped.
+[    0.419703] memshare_child soc:qcom,memshare:qcom,client_1: for memshare_GPS segments only will be dumped.
+[    0.419801] memshare_child soc:qcom,memshare:qcom,client_2: for memshare_FTM segments only will be dumped.
+[    0.419883] memshare_child soc:qcom,memshare:qcom,client_3: for memshare_DIAG segments only will be dumped.
+[    0.423211] iommu: Adding device 18800000.qcom,icnss to group 4
+[    0.423252] icnss: Recursive recovery allowed for WLAN
+[    0.423569] icnss 18800000.qcom,icnss: for wcss_msa0 segments only will be dumped.
+[    0.423720] icnss: Platform driver probed successfully
+[    0.425514] sps: BAM device 0x000000000c184000 is not registered yet.
+[    0.425525] sps:BAM 0x000000000c184000 is registered.
+[    0.427339] c1af000.uart: ttyHS0 at MMIO 0xc1af000 (irq = 159, base_baud = 460800) is a MSM HS UART
+[    0.428991] random: crng init done
+[    0.439670] loop: module loaded
+[    0.439871] zram: Added device: zram0
+[    0.441031] QSEECOM: qseecom_init_control: qseecom.qsee_version = 0x1001000
+[    0.441083] QSEECOM: qseecom_retrieve_ce_data: Device does not support PFE
+[    0.443753] qce 1de0000.qcedev: QTI Crypto 5.3.4 device found @0x1de0000
+[    0.443776] sps:BAM 0x0000000001dc4000 is registered.
+[    0.444113] sps:BAM 0x0000000001dc4000 (va:0x00000000488dfe63) enabled: ver:0x27, number of pipes:16
+[    0.444480] QCE50: qce_sps_init:  QTI MSM CE-BAM at 0x0000000001dc4000 irq 52
+[    0.448878] Error: Driver 'qcrypto' is already registered, aborting...
+[    0.449527] qcom_ice_get_device_tree_data: No vdd-hba-supply regulator, assuming not needed
+[    0.452881] sps:BAM 0x000000000c184000 (va:0x00000000c2d8f596) enabled: ver:0x19, number of pipes:12
+[    0.453389] Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+[    0.454696] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[    0.454702] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    0.454923] tun: Universal TUN/TAP device driver, 1.6
+[    0.455069] CLD80211: Initializing
+[    0.455142] usbcore: registered new interface driver r8152
+[    0.455164] usbcore: registered new interface driver asix
+[    0.455240] usbcore: registered new interface driver ax_usb_nic
+[    0.455263] usbcore: registered new interface driver cdc_ether
+[    0.455284] usbcore: registered new interface driver cdc_eem
+[    0.455310] usbcore: registered new interface driver cdc_ncm
+[    0.459609] msm_sharedmem: msm_sharedmem_probe: Device created for client 'rmtfs'
+[    0.460620] msm-qusb-phy c012000.qusb: c012000.qusb supply USB3_GDSC not found, using dummy regulator
+[    0.460935] msm-qusb-phy c014000.qusb: c014000.qusb supply USB3_GDSC not found, using dummy regulator
+[    0.465227] dwc3 a800000.dwc3: Failed to get clk 'ref': -2
+[    0.465677] dwc3 a800000.dwc3: changing max_speed on rev 00000000
+[    0.471393] usbcore: registered new interface driver uas
+[    0.471426] usbcore: registered new interface driver usb-storage
+[    0.471441] usbcore: registered new interface driver usb_ehset_test
+[    0.471455] usbcore: registered new interface driver lvs
+[    0.472023] usb_qcrndis_init: failed to register diag -17
+[    0.473105] qpnp-pdphy 800f000.qcom,spmi:qcom,pm660@0:qcom,usb-pdphy@1700: usbpd_create failed: -517
+[    0.473351] usbcore: registered new interface driver xpad
+[    0.473371] [synaptics] syna_tcm_module_init (line 3727): Touch IC is not td4320!
+[    0.473378] [synaptics] touch_module_init (line 1319): __init touch module
+[    0.473384] [synaptics] device_module_init (line 718): __init device module
+[    0.473389] [synaptics] testing_module_init (line 2036): __init testing module
+[    0.473394] [synaptics] reflash_module_init (line 2243): __init reflash module
+[    0.473398] [synaptics] recovery_module_init (line 916): __init recovery module
+[    0.473403] [synaptics] zeroflash_module_init (line 1036): __init zeroflash module
+[    0.473407] [synaptics] diag_module_init (line 579): __init diagnostics module
+[    0.480822] iommu: Adding device 5040000.qcom,kgsl-iommu:gfx3d_user to group 5
+[    0.481211] iommu: Adding device 5040000.qcom,kgsl-iommu:gfx3d_secure to group 6
+[    0.487811] kgsl kgsl-3d0: Bus scaling not enabled
+[    0.661887] input: NVTCapacitiveTouchScreen as /devices/virtual/input/input1
+[    0.662053] genirq: irq_chip msmgpio did not update eff. affinity mask of irq 263
+[    0.662348] nvt_driver_init: finished
+[    0.664006] input: qti-haptics as /devices/platform/soc/800f000.qcom,spmi/spmi-0/spmi0-01/800f000.qcom,spmi:qcom,pm660@1:qcom,haptic@c000/input/input2
+[    0.664948] fpc1020 soc:fpc1020: found pin control fpc1020_reset_reset
+[    0.664958] fpc1020 soc:fpc1020: found pin control fpc1020_reset_active
+[    0.664967] fpc1020 soc:fpc1020: found pin control fpc1020_irq_active
+[    0.665232] gf_spi: Macle gf_init failed as fpsensor = 1(2=goodix)
+[    0.666957] rtc-pm8xxx 800f000.qcom,spmi:qcom,pm660@0:qcom,pm660_rtc: rtc core: registered pm8xxx_rtc as rtc0
+[    0.667074] rtc-pm8xxx 800f000.qcom,spmi:qcom,pm660@0:qcom,pm660_rtc: setting system clock to 1972-12-14 11:10:59 UTC (93179459)
+[    0.667494] i2c /dev entries driver
+[    0.668225] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-rot-cdp-setting : doesn't exist in device tree
+[    0.668240] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-rot-vbif-memtype : doesn't exist in device tree
+[    0.668249] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-rot-qos-lut : doesn't exist in device tree
+[    0.668258] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-rot-danger-lut : doesn't exist in device tree
+[    0.668267] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-rot-safe-lut : doesn't exist in device tree
+[    0.668275] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-qos-lut : doesn't exist in device tree
+[    0.668283] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-danger-lut : doesn't exist in device tree
+[    0.668293] sde_mdp_parse_dt_prop_len: <SDEROT_INFO> prop qcom,mdss-inline-rot-safe-lut : doesn't exist in device tree
+[    0.668681] sde_smmu_callback: <SDEROT_INFO> sde_smmu_callback registered domain: 1
+[    0.668689] sde_smmu_callback: <SDEROT_INFO> sde_smmu_callback registered domain: 0
+[    0.669911] No change in context(0==0), skip
+[    0.672086] sde_rotator c900000.qcom,mdss_rotator: <SDEROT_INFO> SDE v4l2 rotator probe success
+[    0.677322] fpc1020 soc:fpc1020: fpc1020_probe: ok
+[    0.681045] iommu: Adding device cc00000.qcom,vidc:non_secure_cb to group 7
+[    0.683612] iommu: Adding device cc00000.qcom,vidc:secure_bitstream_cb to group 8
+[    0.685287] iommu: Adding device cc00000.qcom,vidc:secure_pixel_cb to group 9
+[    0.687379] iommu: Adding device cc00000.qcom,vidc:secure_non_pixel_cb to group 10
+[    0.694695] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_cb1 to group 11
+[    0.694841] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [0] = 3072
+[    0.694851] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [1] = 3073
+[    0.694859] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [2] = 3074
+[    0.694867] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [3] = 3075
+[    0.695576] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_cb2 to group 12
+[    0.695691] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 2, cb->name: cpp sid [0] = 2560
+[    0.696244] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_cb4 to group 13
+[    0.696361] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 2, cb->name: jpeg_enc0 sid [0] = 2048
+[    0.696926] iommu: Adding device soc:qcom,cam_smmu:msm_cam_smmu_cb5 to group 14
+[    0.697082] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 2, cb->name: jpeg_dma sid [0] = 2049
+[    0.705661] msm_actuator_platform_probe:2232 msm_actuator_platform_probe: No/Error Actuator GPIOs
+[    0.711028] msm_camera_config_single_vreg: cam_vdig get failed
+[    1.520080] msm_cci_i2c_read: 956 wait_for_completion_timeout rc = -110
+[    2.320051] msm_cci_flush_queue:181 wait timeout
+[    2.320098] msm_cci_i2c_read_bytes:1052 failed rc -110
+[    2.320121] read_eeprom_memory: read failed
+[    2.320133] msm_eeprom_platform_probe read_eeprom_memory failed
+[    2.335525] msm_camera_config_single_vreg can't disable cam_vdig
+[    2.341741] qcom,eeprom: probe of ca0c000.qcom,cci:qcom,eeprom@0 failed with error -110
+[    2.342109] msm_eeprom_platform_probe failed 2222
+[    2.342747] msm_eeprom_platform_probe failed 2222
+[    2.353483] msm_camera_config_single_vreg: cam_vdig get failed
+[    3.200051] msm_cci_wait: 310 wait for queue: 0
+[    4.000048] msm_cci_flush_queue:181 wait timeout
+[    4.000093] msm_cci_transfer_end: 563 failed rc -110
+[    4.000106] msm_cci_data_queue: 820 failed rc -110
+[    4.000118] msm_camera_cci_i2c_write: line 135 rc = -110
+[    4.020044] read_eeprom_memory: page write failed
+[    4.020056] msm_eeprom_platform_probe read_eeprom_memory failed
+[    4.039352] msm_camera_config_single_vreg can't disable cam_vdig
+[    4.053547] qcom,eeprom: probe of ca0c000.qcom,cci:qcom,eeprom@3 failed with error -110
+[    4.058600] msm_camera_config_single_vreg: cam_vdig get failed
+[    4.880050] msm_cci_i2c_read: 956 wait_for_completion_timeout rc = -110
+[    5.680048] msm_cci_flush_queue:181 wait timeout
+[    5.680093] msm_cci_i2c_read_bytes:1052 failed rc -110
+[    5.680116] read_eeprom_memory: read failed
+[    5.680126] msm_eeprom_platform_probe read_eeprom_memory failed
+[    5.695419] msm_camera_config_single_vreg can't disable cam_vdig
+[    5.701599] qcom,eeprom: probe of ca0c000.qcom,cci:qcom,eeprom@4 failed with error -110
+[    5.712060] msm_camera_config_single_vreg: cam_vdig get failed
+[    6.560052] msm_cci_wait: 310 wait for queue: 0
+[    7.360048] msm_cci_flush_queue:181 wait timeout
+[    7.360094] msm_cci_transfer_end: 563 failed rc -110
+[    7.360106] msm_cci_data_queue: 820 failed rc -110
+[    7.360118] msm_camera_cci_i2c_write: line 135 rc = -110
+[    7.380043] read_eeprom_memory: page write failed
+[    7.380055] msm_eeprom_platform_probe read_eeprom_memory failed
+[    7.399351] msm_camera_config_single_vreg can't disable cam_vdig
+[    7.413528] qcom,eeprom: probe of ca0c000.qcom,cci:qcom,eeprom@5 failed with error -110
+[    7.426753] CAM-SOC msm_camera_get_reg_base:822 err: mem resource vfe_fuse not found
+[    7.426771] CAM-SOC msm_camera_get_res_size:865 err: mem resource vfe_fuse not found
+[    7.427561] msm_vfe48_get_dual_sync_platform_data: dual-vfe-irq not supported !
+[    7.427826] CAM-SOC msm_camera_get_reg_base:822 err: mem resource vfe_fuse not found
+[    7.427840] CAM-SOC msm_camera_get_res_size:865 err: mem resource vfe_fuse not found
+[    7.428344] CAM-SOC msm_camera_get_reg_base:822 err: mem resource msm-cam not found
+[    7.428357] vfe_hw_probe:fail get dual_sync
+[    7.433844] __msm_jpeg_init:1578] Jpeg Device id 0
+[    7.445139] spmi spmi-0: cleanup_irq apid=10 sid=0x0 per=0x13 irq=4
+[    7.449242] QPNP SMB2 probed successfully usb:present=1 type=0 batt:present = 1 health = 1 charge = 1
+[    7.456977] device-mapper: uevent: version 1.0.3
+[    7.457143] device-mapper: ioctl: 4.39.0-ioctl (2018-04-03) initialised: dm-devel@redhat.com
+[    7.457824] bt_power_populate_dt_pinfo: bt-reset-gpio not provided in devicetree
+[    7.457833] bt_power_populate_dt_pinfo: wl-reset-gpio not provided in devicetree
+[    7.457851] bt_dt_parse_vreg_info: qca,bt-vdd-io: is not provided in device tree
+[    7.457857] bt_dt_parse_vreg_info: qca,bt-vdd-xtal: is not provided in device tree
+[    7.457874] bt_dt_parse_vreg_info: qca,bt-vdd-aon: is not provided in device tree
+[    7.457880] bt_dt_parse_vreg_info: qca,bt-vdd-dig: is not provided in device tree
+[    7.457885] bt_dt_parse_vreg_info: qca,bt-vdd-rfa1: is not provided in device tree
+[    7.457890] bt_dt_parse_vreg_info: qca,bt-vdd-rfa2: is not provided in device tree
+[    7.457896] bt_dt_parse_vreg_info: qca,bt-vdd-asd: is not provided in device tree
+[    7.459149] sdhci: Secure Digital Host Controller Interface driver
+[    7.459157] sdhci: Copyright(c) Pierre Ossman
+[    7.459162] sdhci-pltfm: SDHCI platform and OF driver helper
+[    7.460155] sdhci_msm c0c4000.sdhci: Failed to get dll hsr settings from dt
+[    7.460168] sdhci_msm c0c4000.sdhci: core_reset not in DT, skipping reset control
+[    7.460175] sdhci_msm c0c4000.sdhci: unable to acquire core_reset
+[    7.462606] mmc0: CQHCI version 5.10
+[    7.462817] hidraw: raw HID events driver (C) Jiri Kosina
+[    7.462951] mmc0: SDHCI controller on c0c4000.sdhci [c0c4000.sdhci] using 64-bit ADMA in CMDQ mode
+[    7.463334] usbcore: registered new interface driver usbhid
+[    7.463339] usbhid: USB HID core driver
+[    7.463400] ashmem: initialized
+[    7.463967] bimc-bwmon 1008000.qcom,cpu-cpu-ddr-bwmon: BW HWmon governor registered.
+[    7.464800] arm-memlat-mon soc:qcom,cpu0-cpugrp:qcom,cpu0-cpu-ddr-latmon: Memory Latency governor registered.
+[    7.465022] arm-memlat-mon soc:qcom,cpu0-cpugrp:qcom,cpu0-computemon: Compute governor registered.
+[    7.465227] arm-memlat-mon soc:qcom,cpu4-cpugrp:qcom,cpu4-cpu-ddr-latmon: Memory Latency governor registered.
+[    7.465384] arm-memlat-mon soc:qcom,cpu4-cpugrp:qcom,cpu4-computemon: Compute governor registered.
+[    7.469306] usbcore: registered new interface driver snd-usb-audio
+[    7.469561] iommu: Adding device soc:usb_audio_qmi_dev to group 15
+[    7.476084] msm-cdc-pinctrl soc:sdw_clk_data_pinctrl: msm_cdc_pinctrl_probe: Cannot get cdc gpio pinctrl:-19
+[    7.476105] msm-cdc-pinctrl soc:wsa_spkr_en1_pinctrl: msm_cdc_pinctrl_probe: Cannot get cdc gpio pinctrl:-19
+[    7.476122] msm-cdc-pinctrl soc:wsa_spkr_en2_pinctrl: msm_cdc_pinctrl_probe: Cannot get cdc gpio pinctrl:-19
+[    7.478408] i2c-msm-v2 c1b6000.i2c: msm_bus_scale_register_client(mstr-id:84):0x13 (ok)
+[    7.490171] i2c-msm-v2 c1b6000.i2c: NACK: slave not responding, ensure its powered: msgs(n:2 cur:0 tx) bc(rx:1 tx:2) mode:FIFO slv_addr:0x3a MSTR_STS:0x0d1300c8 OPER:0x00000010
+[    7.490223] reading version=0 - retry(0)
+[    7.494131] sdhci_msm c0c4000.sdhci: mmc0: CQE init: success
+[    7.510480] This is max98937! device version 0x43
+[    7.521099] max98927 register component ok.
+[    7.533815] mmc0: Out-of-interrupt timeout is 100[ms]
+[    7.533829] mmc0: eMMC FW version: 0x02
+[    7.540568] mmc0: Command Queue Engine enabled
+[    7.540591] mmc0: new HS400 Enhanced strobe MMC card at address 0001
+[    7.550352] sdhci_msm_pm_qos_cpu_init (): voted for group #0 (mask=0x15) latency=-1
+[    7.550362] sdhci_msm_pm_qos_cpu_init (): voted for group #1 (mask=0x240) latency=-1
+[    7.550381] mmcblk0: mmc0:0001 DH6DAB 58.2 GiB 
+[    7.550441] mmcblk0rpmb: mmc0:0001 DH6DAB partition 3 16.0 MiB, chardev (505:0)
+[    7.551822] GACT probability NOT on
+[    7.551856] Mirror/redirect action on
+[    7.551873] u32 classifier
+[    7.551877]     Actions configured
+[    7.552363]  mmcblk0: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19 p20 p21 p22 p23 p24 p25 p26 p27 p28 p29 p30 p31 p32 p33 p34 p35 p36 p37 p38 p39 p40 p41 p42 p43 p44 p45 p46 p47 p48 p49 p50 p51 p52 p53 p54 p55 p56 p57 p58 p59 p60 p61 p62 p63 p64 p65 p66
+[    7.552692] xt_time: kernel timezone is -0000
+[    7.552771] gre: GRE over IPv4 demultiplexor driver
+[    7.552777] IPv4 over IPsec tunneling driver
+[    7.553479] Initializing XFRM netlink socket
+[    7.553503] IPsec XFRM device driver
+[    7.553763] NET: Registered protocol family 10
+[    7.554680] Segment Routing with IPv6
+[    7.554801] mip6: Mobile IPv6
+[    7.555251] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    7.555740] NET: Registered protocol family 17
+[    7.555757] NET: Registered protocol family 15
+[    7.555971] Bluetooth: RFCOMM socket layer initialized
+[    7.555977] Bluetooth: RFCOMM ver 1.11
+[    7.555984] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[    7.555988] Bluetooth: BNEP filters: protocol multicast
+[    7.555995] Bluetooth: BNEP socket layer initialized
+[    7.556000] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[    7.556007] Bluetooth: HIDP socket layer initialized
+[    7.556082] l2tp_core: L2TP core driver, V2.0
+[    7.556088] l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+[    7.556134] l2tp_netlink: L2TP netlink interface
+[    7.556164] l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+[    7.556169] l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+[    7.556265] sctp: Hash tables configured (bind 256/256)
+[    7.556429] Key type dns_resolver registered
+[    7.557063] sdhci_msm c084000.sdhci: Failed to get dll hsr settings from dt
+[    7.557077] sdhci_msm c084000.sdhci: core_reset not in DT, skipping reset control
+[    7.557083] sdhci_msm c084000.sdhci: unable to acquire core_reset
+[    7.557283] cam_dvdd_gpio_regulator: supplied by pm660_s5
+[    7.557611] cam_rear_dvdd_gpio_regulator: supplied by pm660_s5
+[    7.558934] dwc3 a800000.dwc3: Failed to get clk 'ref': -2
+[    7.559318] dwc3 a800000.dwc3: changing max_speed on rev 00000000
+[    7.562685] sps:BAM 0x000000000a904000 is registered.
+[    7.571345] mmc1: SDHCI controller on c084000.sdhci [c084000.sdhci] using 64-bit ADMA in legacy mode
+[    7.573562] debugfs is not enabled in the kernel
+[    7.573606] FG: fg_gen3_probe: battery SOC:50 voltage: 4349354uV temp: 280
+[    7.582055] mdss_dp_parse_gpio_params: 995,hpd gpio not specified
+[    7.582221] mdss_register_panel: adding framebuffer device c990000.qcom,dp_ctrl
+[    7.582446] mdss_dp_device_register: dp initialized
+[    7.582453] hdmi_edid_config_override: invalid edid ctrl data
+[    7.583170] dwc3 a800000.dwc3: Failed to get clk 'ref': -2
+[    7.583550] dwc3 a800000.dwc3: changing max_speed on rev 00000000
+[    7.587137] sps:BAM 0x000000000a904000 is registered.
+[    7.588117] mdss_fb_probe: fb2: split_mode:0 left:0 right:0
+[    7.588192] mdss_fb_register: FrameBuffer[2] 640x480 registered successfully!
+[    7.588501] mdss_mdp_splash_parse_dt: splash mem child node is not present
+[    7.589098] registered taskstats version 1
+[    7.589105] Loading compiled-in X.509 certificates
+[    7.589853] Loaded X.509 cert 'Android: 7e4333f9bba00adfe0ede979e28ed1920492b40f'
+[    7.589903] Key type ._fscrypt registered
+[    7.589908] Key type .fscrypt registered
+[    7.589912] Key type fscrypt-provisioning registered
+[    7.590546] mdss_mdp_kcal_store_fb0_ctl panel name tianma nt36672a fhdplus video mode dsi panel
+[    7.590553] mdss_mdp_kcal_store_fb0_ctl panel found...
+[    7.590592] kcal_ctrl_init: registered
+[    7.593030] fastrpc soc:qcom,msm-adsprpc-mem: for adsp_rh segments only will be dumped.
+[    7.593154] adsprpc: init_secure_vmid_list: secure VMID = 33
+[    7.593199] adsprpc: fastrpc_probe: service location enabled for avs/audio (audio_pdr_adsprpc)
+[    7.593222] adsprpc: fastrpc_probe: service location enabled for tms/servreg (sensors_pdr_adsprpc)
+[    7.593923] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb1 to group 16
+[    7.594610] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb2 to group 17
+[    7.595197] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb3 to group 18
+[    7.595772] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb4 to group 19
+[    7.596377] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb5 to group 20
+[    7.596958] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb6 to group 21
+[    7.597548] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb7 to group 22
+[    7.598133] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb8 to group 23
+[    7.598711] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb9 to group 24
+[    7.599298] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb10 to group 25
+[    7.599879] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb11 to group 26
+[    7.600503] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb12 to group 27
+[    7.601098] iommu: Adding device soc:qcom,msm_fastrpc:qcom,msm_fastrpc_compute_cb13 to group 28
+[    7.602235] adsprpc: fastrpc_device_init: SSR notifier registered for adsp
+[    7.602243] adsprpc: fastrpc_device_init: SSR notifier registered for modem
+[    7.602252] adsprpc: fastrpc_device_init: SSR notifier registered for slpi
+[    7.602258] adsprpc: fastrpc_device_init: SSR notifier registered for cdsp
+[    7.606293] input: soc:gpio_keys as /devices/platform/soc/soc:gpio_keys/input/input3
+[    7.612145] rmnet_ipa started initialization
+[    7.612162] IPA SSR support = True
+[    7.612165] IPA ipa-loaduC = True
+[    7.612169] IPA SG support = True
+[    7.612172] IPA Napi Enable = True
+[    7.612176] using default for wan-rx-desc-size = 1024
+[    7.615089] ipa ipa_sps_irq_control_all:957 EP (5) not allocated.
+[    7.615101] ipa ipa2_uc_state_check:293 uC is not loaded
+[    7.615839] rmnet_ipa completed initialization
+[    7.616325] RNDIS_IPA module is loaded.
+[    7.619144] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    7.619738] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    7.620144] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    7.621960] regulator_proxy_consumer_remove_all: removing regulator proxy consumer requests
+[    7.621991] ALSA device list:
+[    7.621994]   No soundcards found.
+[    7.622030] Warning: unable to open an initial console.
+[    7.622068] md: Waiting for all devices to be available before autodetect
+[    7.622072] md: If you don't use raid, use raid=noautodetect
+[    7.622252] md: Autodetecting RAID arrays.
+[    7.622255] md: autorun ...
+[    7.622258] md: ... autorun DONE.
+[    7.624767] EXT4-fs (mmcblk0p63): mounted filesystem without journal. Opts: (null)
+[    7.624785] VFS: Mounted root (ext4 filesystem) readonly on device 259:31.
+[    7.626037] Freeing unused kernel memory: 3456K
+[    7.656844] mmc1: new ultra high speed SDR104 SDXC card at address 0001
+[    7.657470] sdhci_msm_pm_qos_cpu_init (): voted for group #0 (mask=0x15) latency=-1
+[    7.657476] sdhci_msm_pm_qos_cpu_init (): voted for group #1 (mask=0x240) latency=-1
+[    7.657490] mmcblk1: mmc1:0001 EC2QT 59.6 GiB 
+[    7.661612]  mmcblk1: p1
+[    7.680158] Run /init as init process
+[    7.848406] init: init first stage started!
+[    7.851925] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    7.853735] init: [libfs_mgr]ReadDefaultFstab(): failed to find device default fstab
+[    7.886192] init: [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/platform/soc/c0c4000.sdhci/by-name/vendor
+[    7.888509] EXT4-fs (mmcblk0p64): mounted filesystem without journal. Opts: barrier=1,discard
+[    7.888561] init: [libfs_mgr]__mount(source=/dev/block/platform/soc/c0c4000.sdhci/by-name/vendor,target=/vendor,type=ext4)=0: Success
+[    7.888902] init: Failed to open device-mapper: No such file or directory
+[    7.890109] init: DM_DEV_STATUS failed for scratch: Bad file descriptor
+[    7.891026] init: DM_DEV_STATUS failed for scratch: Bad file descriptor
+[    7.891782] init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+[    7.929219] init: Loading SELinux policy
+[    7.950991] SELinux:  Permission nlmsg_readpriv in class netlink_route_socket not defined in policy.
+[    7.951001] SELinux:  Permission nlmsg_getneigh in class netlink_route_socket not defined in policy.
+[    7.951109] SELinux:  Class perf_event not defined in policy.
+[    7.951113] SELinux:  Class anon_inode not defined in policy.
+[    7.951116] SELinux: the above unknown classes and permissions will be denied
+[    7.951146] SELinux:  policy capability network_peer_controls=1
+[    7.951150] SELinux:  policy capability open_perms=1
+[    7.951153] SELinux:  policy capability extended_socket_class=1
+[    7.951156] SELinux:  policy capability always_check_network=0
+[    7.951158] SELinux:  policy capability cgroup_seclabel=0
+[    7.951161] SELinux:  policy capability nnp_nosuid_transition=1
+[    7.994414] audit: type=1403 audit(93179466.819:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[    7.994576] selinux: SELinux: Loaded policy from /vendor/etc/selinux/precompiled_sepolicy
+[    7.994576] 
+[    7.994876] audit: type=1404 audit(93179466.819:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[    8.020870] of_batterydata_get_best_profile: 3632066_lc_m6100_sunwoda_4000mah_fg_averaged_masterslave_oct17th2018 found
+[    8.026131] FG: is_profile_load_required: Profiles doesn't match, skipping loading it since force_load_profile is disabled
+[    8.064210] selinux: SELinux: Loaded file_contexts
+[    8.064210] 
+[    8.097644] init: init second stage started!
+[    8.125937] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    8.132166] selinux: SELinux: Loaded file_contexts
+[    8.132166] 
+[    8.132195] init: Running restorecon...
+[    8.151101] init: Couldn't load property file '/product_services/build.prop': open() failed: No such file or directory: No such file or directory
+[    8.151125] init: Couldn't load property file '/factory/factory.prop': open() failed: No such file or directory: No such file or directory
+[    8.151972] init: Setting product property ro.product.brand to 'Xiaomi' (from ro.product.odm.brand)
+[    8.151990] init: Setting product property ro.product.device to 'lavender' (from ro.product.odm.device)
+[    8.152006] init: Setting product property ro.product.manufacturer to 'Xiaomi' (from ro.product.odm.manufacturer)
+[    8.152021] init: Setting product property ro.product.model to 'Redmi Note 7' (from ro.product.odm.model)
+[    8.152036] init: Setting product property ro.product.name to 'lineage_lavender' (from ro.product.odm.name)
+[    8.220677] init: Created socket '/dev/socket/property_service', mode 666, user 0, group 0
+[    8.221617] init: SetupMountNamespaces done
+[    8.223231] init: Forked subcontext for 'u:r:vendor_init:s0' with pid 513
+[    8.224185] init: Forked subcontext for 'u:r:vendor_init:s0' with pid 514
+[    8.224337] init: Parsing file /init.rc...
+[    8.225672] init: Added '/init.environ.rc' to import list
+[    8.225700] init: Added '/init.usb.rc' to import list
+[    8.225730] init: Added '/init.qcom.rc' to import list
+[    8.225755] init: Added '/vendor/etc/init/hw/init.qcom.rc' to import list
+[    8.225772] init: Added '/init.usb.configfs.rc' to import list
+[    8.225797] init: Added '/init.zygote64_32.rc' to import list
+[    8.225814] init: Added '/init.nethunter.rc' to import list
+[    8.227898] init: Parsing file /init.environ.rc...
+[    8.228203] init: Parsing file /init.usb.rc...
+[    8.228879] init: Parsing file /init.qcom.rc...
+[    8.228910] init: Unable to read config file '/init.qcom.rc': open() failed: No such file or directory
+[    8.229398] init: Parsing file /vendor/etc/init/hw/init.qcom.rc...
+[    8.230317] init: Added '/vendor/etc/init/hw/init.qcom.usb.rc' to import list
+[    8.230336] init: Added '/vendor/etc/init/hw/init.msm.usb.configfs.rc' to import list
+[    8.230351] init: Added '/vendor/etc/init/hw/init.target.rc' to import list
+[    8.230367] init: Added '/vendor/etc/init/hw/init.qcom.factory.rc' to import list
+[    8.230381] init: Added '/vendor/etc/init/hw/init.qcom.test.rc' to import list
+[    8.230395] init: Added '/vendor/etc/init/hw/init.device.rc' to import list
+[    8.237710] init: Parsing file /vendor/etc/init/hw/init.qcom.usb.rc...
+[    8.247154] init: Parsing file /vendor/etc/init/hw/init.msm.usb.configfs.rc...
+[    8.254293] init: Parsing file /vendor/etc/init/hw/init.target.rc...
+[    8.256932] init: Parsing file /vendor/etc/init/hw/init.qcom.factory.rc...
+[    8.256970] init: Unable to read config file '/vendor/etc/init/hw/init.qcom.factory.rc': open() failed: No such file or directory
+[    8.256997] init: Parsing file /vendor/etc/init/hw/init.qcom.test.rc...
+[    8.257028] init: Unable to read config file '/vendor/etc/init/hw/init.qcom.test.rc': open() failed: No such file or directory
+[    8.257073] init: Parsing file /vendor/etc/init/hw/init.device.rc...
+[    8.257893] init: Parsing file /init.usb.configfs.rc...
+[    8.258760] init: Parsing file /init.zygote64_32.rc...
+[    8.259176] init: Parsing file /init.nethunter.rc...
+[    8.259203] init: Unable to read config file '/init.nethunter.rc': open() failed: No such file or directory
+[    8.259228] init: Parsing directory /system/etc/init...
+[    8.259475] init: Parsing file /system/etc/init/adb_root.rc...
+[    8.259802] init: Parsing file /system/etc/init/android.hidl.allocator@1.0-service.rc...
+[    8.260093] init: Parsing file /system/etc/init/android.system.suspend@1.0-service.rc...
+[    8.260339] init: Parsing file /system/etc/init/apexd.rc...
+[    8.260609] init: Parsing file /system/etc/init/art_apex_boot_integrity.rc...
+[    8.260826] init: Parsing file /system/etc/init/ashmemd.rc...
+[    8.261062] init: Parsing file /system/etc/init/atrace.rc...
+[    8.262119] init: Parsing file /system/etc/init/atrace_userdebug.rc...
+[    8.262404] init: Parsing file /system/etc/init/audioserver.rc...
+[    8.262752] init: Parsing file /system/etc/init/blank_screen.rc...
+[    8.263044] init: Parsing file /system/etc/init/bootanim.rc...
+[    8.263345] init: Parsing file /system/etc/init/bootstat-debug.rc...
+[    8.263593] init: Parsing file /system/etc/init/bootstat.rc...
+[    8.264085] init: Parsing file /system/etc/init/bpfloader.rc...
+[    8.264462] init: Parsing file /system/etc/init/cameraserver.rc...
+[    8.264772] init: Parsing file /system/etc/init/drmserver.rc...
+[    8.265069] init: Parsing file /system/etc/init/dumpstate.rc...
+[    8.265483] init: Parsing file /system/etc/init/flags_health_check.rc...
+[    8.265766] init: Parsing file /system/etc/init/gatekeeperd.rc...
+[    8.266037] init: Parsing file /system/etc/init/gpuservice.rc...
+[    8.266322] init: Parsing file /system/etc/init/gsid.rc...
+[    8.266637] init: Parsing file /system/etc/init/heapprofd.rc...
+[    8.266972] init: Parsing file /system/etc/init/hwservicemanager.rc...
+[    8.267265] init: Parsing file /system/etc/init/idmap2d.rc...
+[    8.267535] init: Parsing file /system/etc/init/incidentd.rc...
+[    8.267826] init: Parsing file /system/etc/init/init-debug.rc...
+[    8.268076] init: Parsing file /system/etc/init/installd.rc...
+[    8.268640] init: Parsing file /system/etc/init/iorapd.rc...
+[    8.268929] init: Parsing file /system/etc/init/keystore.rc...
+[    8.269214] init: Parsing file /system/etc/init/lineage-adb.rc...
+[    8.269474] init: Parsing file /system/etc/init/lineage-iosched.rc...
+[    8.269895] init: Parsing file /system/etc/init/lineage-livedisplay.rc...
+[    8.270159] init: Parsing file /system/etc/init/lineage-radio.rc...
+[    8.270385] init: Parsing file /system/etc/init/lineage-ssh.rc...
+[    8.270614] init: Parsing file /system/etc/init/lineage-system.rc...
+[    8.270908] init: /system/etc/init/lineage-system.rc: 14: ignored duplicate definition of service 'bugreport'
+[    8.270923] init: Parsing file /system/etc/init/lineage-updates.rc...
+[    8.271149] init: Parsing file /system/etc/init/lmkd.rc...
+[    8.271475] init: Parsing file /system/etc/init/logcatd.rc...
+[    8.271916] init: Parsing file /system/etc/init/logd.rc...
+[    8.272360] init: Parsing file /system/etc/init/logtagd.rc...
+[    8.272624] init: Parsing file /system/etc/init/lpdumpd.rc...
+[    8.272983] init: Parsing file /system/etc/init/mdnsd.rc...
+[    8.273283] init: Parsing file /system/etc/init/mediadrmserver.rc...
+[    8.273577] init: Parsing file /system/etc/init/mediaextractor.rc...
+[    8.273873] init: Parsing file /system/etc/init/mediametrics.rc...
+[    8.274171] init: Parsing file /system/etc/init/mediaserver.rc...
+[    8.274506] init: Parsing file /system/etc/init/mtpd.rc...
+[    8.274814] init: Parsing file /system/etc/init/netd.rc...
+[    8.275129] init: Parsing file /system/etc/init/perfetto.rc...
+[    8.275585] init: Parsing file /system/etc/init/perfservice.rc...
+[    8.275864] init: Parsing file /system/etc/init/racoon.rc...
+[    8.276155] init: Parsing file /system/etc/init/recovery-persist.rc...
+[    8.276397] init: Parsing file /system/etc/init/rss_hwm_reset.rc...
+[    8.276689] init: Parsing file /system/etc/init/servicemanager.rc...
+[    8.277004] init: Parsing file /system/etc/init/statsd.rc...
+[    8.277312] init: Parsing file /system/etc/init/storaged.rc...
+[    8.277604] init: Parsing file /system/etc/init/surfaceflinger.rc...
+[    8.277935] init: Parsing file /system/etc/init/tombstoned.rc...
+[    8.278237] init: Parsing file /system/etc/init/traceur.rc...
+[    8.278483] init: Parsing file /system/etc/init/uncrypt.rc...
+[    8.278849] init: Parsing file /system/etc/init/usbd.rc...
+[    8.279126] init: Parsing file /system/etc/init/vdc.rc...
+[    8.279368] init: Parsing file /system/etc/init/vold.rc...
+[    8.279654] init: Parsing file /system/etc/init/wait_for_keymaster.rc...
+[    8.279932] init: Parsing file /system/etc/init/wfdservice.rc...
+[    8.280241] init: Parsing file /system/etc/init/wifi-events.rc...
+[    8.280585] init: Parsing file /system/etc/init/wificond.rc...
+[    8.280946] init: Parsing directory /product/etc/init...
+[    8.281228] init: Parsing file /product/etc/init/dpmd.rc...
+[    8.281610] init: Parsing file /product_services/etc/init...
+[    8.281645] init: Unable to read config file '/product_services/etc/init': open() failed: No such file or directory
+[    8.281685] init: Parsing file /odm/etc/init...
+[    8.281716] init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+[    8.281740] init: Parsing directory /vendor/etc/init...
+[    8.281961] init: Parsing file /vendor/etc/init/android.hardware.audio@2.0-service.rc...
+[    8.282459] init: /vendor/etc/init/android.hardware.audio@2.0-service.rc: 13: Interface 'android.hardware.audio@4.0::IDevicesFactory/default' redefined in vendor.audio-hal-2-0 but is already defined by vendor.audio-hal-2-0
+[    8.282592] init: /vendor/etc/init/android.hardware.audio@2.0-service.rc: 14: Interface 'android.hardware.audio@2.0::IDevicesFactory/default' redefined in vendor.audio-hal-2-0 but is already defined by vendor.audio-hal-2-0
+[    8.282624] init: /vendor/etc/init/android.hardware.audio@2.0-service.rc: 1: ignored duplicate definition of service 'vendor.audio-hal-2-0'
+[    8.282646] init: Parsing file /vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.xiaomi_sdm660.rc...
+[    8.283048] init: Parsing file /vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc...
+[    8.283344] init: Parsing file /vendor/etc/init/android.hardware.camera.provider@2.4-service.rc...
+[    8.283777] init: Parsing file /vendor/etc/init/android.hardware.cas@1.1-service.rc...
+[    8.284067] init: Parsing file /vendor/etc/init/android.hardware.configstore@1.1-service.rc...
+[    8.284344] init: Parsing file /vendor/etc/init/android.hardware.drm@1.0-service.rc...
+[    8.284806] init: Parsing file /vendor/etc/init/android.hardware.drm@1.2-service.clearkey.rc...
+[    8.285614] init: Parsing file /vendor/etc/init/android.hardware.drm@1.2-service.widevine.rc...
+[    8.286634] init: Parsing file /vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc...
+[    8.286912] init: Parsing file /vendor/etc/init/android.hardware.gnss@2.0-service-qti.rc...
+[    8.287209] init: Parsing file /vendor/etc/init/android.hardware.graphics.allocator@2.0-service.rc...
+[    8.287637] init: Parsing file /vendor/etc/init/android.hardware.graphics.composer@2.1-service.rc...
+[    8.287949] init: Parsing file /vendor/etc/init/android.hardware.health@2.0-service.rc...
+[    8.288252] init: Parsing file /vendor/etc/init/android.hardware.ir@1.0-service.rc...
+[    8.288545] init: Parsing file /vendor/etc/init/android.hardware.keymaster@4.0-service-qti.rc...
+[    8.288844] init: Parsing file /vendor/etc/init/android.hardware.light@2.0-service.xiaomi_sdm660.rc...
+[    8.289188] init: Parsing file /vendor/etc/init/android.hardware.media.omx@1.0-service.rc...
+[    8.289505] init: Parsing file /vendor/etc/init/android.hardware.memtrack@1.0-service.rc...
+[    8.289795] init: Parsing file /vendor/etc/init/android.hardware.power@1.2-service-qti.rc...
+[    8.290129] init: Parsing file /vendor/etc/init/android.hardware.sensors@1.0-service.rc...
+[    8.290408] init: Parsing file /vendor/etc/init/android.hardware.thermal@1.0-service.rc...
+[    8.290661] init: Parsing file /vendor/etc/init/android.hardware.usb@1.0-service.rc...
+[    8.290912] init: Parsing file /vendor/etc/init/android.hardware.vibrator@1.0-service.rc...
+[    8.291205] init: Parsing file /vendor/etc/init/android.hardware.wifi@1.0-service.rc...
+[    8.291506] init: Parsing file /vendor/etc/init/cnd.rc...
+[    8.291824] init: Parsing file /vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc...
+[    8.292107] init: Parsing file /vendor/etc/init/dataadpl.rc...
+[    8.292407] init: Parsing file /vendor/etc/init/dataqti.rc...
+[    8.292723] init: Parsing file /vendor/etc/init/dpmQmiMgr.rc...
+[    8.292999] init: Parsing file /vendor/etc/init/hostapd.android.rc...
+[    8.293642] init: Parsing file /vendor/etc/init/ims_rtp_daemon.rc...
+[    8.294044] init: /vendor/etc/init/ims_rtp_daemon.rc: 7: ignored duplicate definition of service 'vendor.ims_rtp_daemon'
+[    8.294081] init: Parsing file /vendor/etc/init/imsdatadaemon.rc...
+[    8.294440] init: /vendor/etc/init/imsdatadaemon.rc: 7: ignored duplicate definition of service 'vendor.imsdatadaemon'
+[    8.294477] init: Parsing file /vendor/etc/init/imsqmidaemon.rc...
+[    8.294843] init: /vendor/etc/init/imsqmidaemon.rc: 6: ignored duplicate definition of service 'vendor.imsqmidaemon'
+[    8.294866] init: Parsing file /vendor/etc/init/imsrcsd.rc...
+[    8.295198] init: /vendor/etc/init/imsrcsd.rc: 5: ignored duplicate definition of service 'vendor.imsrcsservice'
+[    8.295221] init: Parsing file /vendor/etc/init/init.time_daemon.rc...
+[    8.295592] init: /vendor/etc/init/init.time_daemon.rc: 10: ignored duplicate definition of service 'time_daemon'
+[    8.295614] init: Parsing file /vendor/etc/init/ipacm.rc...
+[    8.295951] init: Parsing file /vendor/etc/init/netmgrd.rc...
+[    8.296426] init: Parsing file /vendor/etc/init/port-bridge.rc...
+[    8.296769] init: Parsing file /vendor/etc/init/qcrild.rc...
+[    8.297314] init: Parsing file /vendor/etc/init/rild.rc...
+[    8.297651] init: Parsing file /vendor/etc/init/vendor.display.color@1.0-service.rc...
+[    8.297965] init: Parsing file /vendor/etc/init/vendor.lineage.livedisplay@2.0-service-sdm.rc...
+[    8.298291] init: Parsing file /vendor/etc/init/vendor.lineage.livedisplay@2.0-service-sysfs.rc...
+[    8.298710] init: Parsing file /vendor/etc/init/vendor.lineage.trust@1.0-service.rc...
+[    8.299028] init: Parsing file /vendor/etc/init/vendor.qti.hardware.alarm@1.0-service.rc...
+[    8.299344] init: Parsing file /vendor/etc/init/vendor.qti.hardware.soter@1.0-service.rc...
+[    8.299665] init: Parsing file /vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc...
+[    8.300004] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.mlipay@1.1-service.rc...
+[    8.300319] init: Parsing file /vendor/etc/init/vndservicemanager.rc...
+[    8.301093] init: processing action (SetupCgroups) from (<Builtin Action>:0)
+[    8.304871] libprocessgroup: Failed to mount memory cgroup: No such file or directory
+[    8.304898] libprocessgroup: Failed to setup memory cgroup
+[    8.305059] libprocessgroup: Failed to mount schedtune cgroup: No such file or directory
+[    8.305079] libprocessgroup: Failed to setup schedtune cgroup
+[    8.305430] init: processing action (early-init) from (/init.rc:19)
+[    8.307521] init: Failed to open device-mapper: No such file or directory
+[    8.307580] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.307604] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.309109] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.309133] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.312178] init: starting service 'ueventd'...
+[    8.315657] init: starting service 'apexd-bootstrap'...
+[    8.317747] init: SVC_EXEC service 'apexd-bootstrap' pid 516 (uid 0 gid 1000+0 context default) started; waiting...
+[    8.335668] audit: type=1400 audit(93179467.159:4): avc:  denied  { sys_nice } for  pid=515 comm="ueventd" capability=23  scontext=u:r:ueventd:s0 tcontext=u:r:ueventd:s0 tclass=capability permissive=0
+[    8.335715] ueventd: ueventd started!
+[    8.338565] selinux: SELinux: Loaded file_contexts
+[    8.338565] 
+[    8.338676] ueventd: Parsing file /ueventd.rc...
+[    8.339693] ueventd: Parsing file /vendor/ueventd.rc...
+[    8.341210] ueventd: /vendor/ueventd.rc: 169: /sys/ lines must have 5 entries
+[    8.341772] ueventd: Parsing file /odm/ueventd.rc...
+[    8.341790] ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[    8.341803] ueventd: Parsing file /ueventd.qcom.rc...
+[    8.341815] ueventd: Unable to read config file '/ueventd.qcom.rc': open() failed: No such file or directory
+[    8.342225] ueventd: [libfs_mgr]Warning: unknown flag: resize
+[    8.342238] ueventd: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.366152] apexd: Bootstrap subcommand detected
+[    8.370883] apexd: Scanning /system/apex for embedded keys
+[    8.371201] apexd: Scanning /product/apex for embedded keys
+[    8.371244] apexd: ... does not exist. Skipping
+[    8.371284] apexd: Scanning /system/apex looking for APEX packages.
+[    8.371343] apexd: Found /system/apex/com.android.runtime.release
+[    8.371522] apexd: Successfully bind-mounted flattened package /system/apex/com.android.runtime.release on /apex/com.android.runtime@1
+[    8.371591] apexd: Found /system/apex/com.android.conscrypt
+[    8.371671] apexd: Skipped when bootstrapping
+[    8.371707] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.371711] apexd: Found /system/apex/com.android.media.swcodec
+[    8.371727] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.371785] apexd: Skipped when bootstrapping
+[    8.371822] apexd: Found /system/apex/com.android.resolv
+[    8.371893] apexd: Skipped when bootstrapping
+[    8.371928] apexd: Found /system/apex/com.android.media
+[    8.371998] apexd: Skipped when bootstrapping
+[    8.372035] apexd: Found /system/apex/com.android.tzdata
+[    8.372141] apexd: Successfully bind-mounted flattened package /system/apex/com.android.tzdata on /apex/com.android.tzdata@290000000
+[    8.372210] apexd: Activated 6 packages. Skipped: 0
+[    8.372247] apexd: Bootstrapping done
+[    8.372468] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.372490] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.372800] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.372817] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.373344] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.373363] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.373548] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.373566] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.374071] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.374089] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.374262] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.374279] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.374635] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.374653] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.374837] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.374855] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.375243] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.375261] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.375608] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.375626] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.375985] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.376004] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.376251] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.376268] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.376626] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.376645] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.376825] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.376842] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.377200] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.377219] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.377388] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.377405] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.377757] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.377776] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.377943] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[    8.377960] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[    8.378317] init: [libfs_mgr]Warning: unknown flag: resize
+[    8.378336] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[    8.378577] init: Service 'apexd-bootstrap' (pid 516) exited with status 0 waiting took 0.061000 seconds
+[    8.379051] init: processing action (early-init) from (/init.environ.rc:2)
+[    8.379223] init: processing action (early-init) from (/vendor/etc/init/hw/init.qcom.rc:35)
+[    8.380681] init: starting service 'exec 1 (/vendor/bin/modprobe -a -d /vendor/lib/modules msm_11ad_proxy)'...
+[    8.383431] init: SVC_EXEC service 'exec 1 (/vendor/bin/modprobe -a -d /vendor/lib/modules msm_11ad_proxy)' pid 517 (uid 0 gid 0+0 context u:r:vendor_modprobe:s0) started; waiting...
+[    8.431388] init: Service 'exec 1 (/vendor/bin/modprobe -a -d /vendor/lib/modules msm_11ad_proxy)' (pid 517) exited with status 1 waiting took 0.048000 seconds
+[    8.431622] init: processing action (wait_for_coldboot_done) from (<Builtin Action>:0)
+[    8.923428] msm-usb-ssphy-qmp c010000.ssphy: USB QMP PHY: Update TYPEC CTRL(2)
+[    9.530268] i2c-msm-v2 c175000.i2c: msm_bus_scale_register_client(mstr-id:86):0x1c (ok)
+[    9.959861] ueventd: Coldboot took 1.617 seconds
+[    9.963362] init: wait for '/dev/.coldboot_done' took 1531ms
+[    9.964048] init: Command 'wait_for_coldboot_done' action=wait_for_coldboot_done (<Builtin Action>:0) took 1532ms and succeeded
+[    9.964260] init: processing action (MixHwrngIntoLinuxRng) from (<Builtin Action>:0)
+[    9.965035] init: Mixed 512 bytes from /dev/hw_random into /dev/urandom
+[    9.965167] init: processing action (SetMmapRndBits) from (<Builtin Action>:0)
+[    9.965825] init: processing action (SetKptrRestrict) from (<Builtin Action>:0)
+[    9.966261] init: processing action (KeychordInit) from (<Builtin Action>:0)
+[    9.966532] init: EVIOCSMASK not supported: Invalid argument
+[   10.150249] init: Command 'KeychordInit' action=KeychordInit (<Builtin Action>:0) took 183ms and succeeded
+[   10.150288] init: processing action (console_init) from (<Builtin Action>:0)
+[   10.150355] init: processing action (init) from (/init.rc:51)
+[   10.152938] init: Command 'symlink /system/lib /lib' action=init (/init.rc:66) took 0ms and failed: symlink() failed: Read-only file system
+[   10.153173] init: Command 'symlink /system/usr /usr' action=init (/init.rc:67) took 0ms and failed: symlink() failed: Read-only file system
+[   10.153372] init: Command 'symlink /system/var /var' action=init (/init.rc:68) took 0ms and failed: symlink() failed: Read-only file system
+[   10.156761] init: Command 'write /dev/blkio/blkio.weight 1000' action=init (/init.rc:107) took 0ms and failed: Unable to write to file '/dev/blkio/blkio.weight': open() failed: Permission denied
+[   10.157341] init: Command 'write /dev/blkio/background/blkio.weight 200' action=init (/init.rc:108) took 0ms and failed: Unable to write to file '/dev/blkio/background/blkio.weight': open() failed: Permission denied
+[   10.157845] init: Command 'write /dev/blkio/blkio.group_idle 0' action=init (/init.rc:109) took 0ms and failed: Unable to write to file '/dev/blkio/blkio.group_idle': open() failed: Permission denied
+[   10.158392] init: Command 'write /dev/blkio/background/blkio.group_idle 0' action=init (/init.rc:110) took 0ms and failed: Unable to write to file '/dev/blkio/background/blkio.group_idle': open() failed: Permission denied
+[   10.159686] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.159702] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.160536] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.160584] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.161287] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.161330] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.162187] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.162232] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.162681] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.162723] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.163552] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.163598] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.164082] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.164123] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.164958] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.165005] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.165414] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.165456] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.166285] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.166330] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.190879] init: Command 'write /dev/cpuctl/cpu.rt_period_us 1000000' action=init (/init.rc:188) took 0ms and failed: Unable to write to file '/dev/cpuctl/cpu.rt_period_us': open() failed: Permission denied
+[   10.191558] init: Command 'write /dev/cpuctl/cpu.rt_runtime_us 950000' action=init (/init.rc:189) took 0ms and failed: Unable to write to file '/dev/cpuctl/cpu.rt_runtime_us': open() failed: Permission denied
+[   10.201543] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.201567] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.201992] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.202010] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.202254] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.202269] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.202576] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.202592] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.202753] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.202768] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.203067] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.203083] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.203224] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.203238] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.203534] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.203549] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.203692] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.203707] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.204005] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.204020] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.204965] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.204980] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.205290] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.205306] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.205518] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.205532] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.205835] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.205851] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.206013] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.206027] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.206318] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.206334] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.206476] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.206490] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.206788] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.206804] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.206946] init: DM_DEV_STATUS failed for system: Bad file descriptor
+[   10.206961] init: DM_DEV_STATUS failed for vroot: Bad file descriptor
+[   10.207253] init: [libfs_mgr]Warning: unknown flag: resize
+[   10.207268] init: [libfs_mgr]Warning: unknown flag: crashcheck
+[   10.208042] Registered swp emulation handler
+[   10.213311] init: starting service 'logd'...
+[   10.215432] init: Created socket '/dev/socket/logd', mode 666, user 1036, group 1036
+[   10.215715] init: Created socket '/dev/socket/logdr', mode 666, user 1036, group 1036
+[   10.215902] init: starting service 'servicemanager'...
+[   10.215965] init: Created socket '/dev/socket/logdw', mode 222, user 1036, group 1036
+[   10.216064] init: Opened file '/proc/kmsg', flags 0
+[   10.216095] init: Opened file '/dev/kmsg', flags 1
+[   10.217855] init: starting service 'hwservicemanager'...
+[   10.219613] init: starting service 'vndservicemanager'...
+[   10.221076] init: processing action (init) from (/vendor/etc/init/hw/init.qcom.rc:54)
+[   10.226682] init: processing action (init) from (/vendor/etc/init/hw/init.target.rc:30)
+[   10.228617] audit: type=1400 audit(93179469.049:5): avc:  denied  { create } for  pid=513 comm="init" name="schedtune.sched_boost_no_override" scontext=u:r:vendor_init:s0 tcontext=u:object_r:device:s0 tclass=file permissive=0
+[   10.228761] init: Command 'write /dev/stune/foreground/schedtune.sched_boost_no_override 1' action=init (/vendor/etc/init/hw/init.target.rc:31) took 2ms and failed: Unable to write to file '/dev/stune/foreground/schedtune.sched_boost_no_override': open() failed: Permission denied
+[   10.229268] audit: type=1400 audit(93179469.049:6): avc:  denied  { create } for  pid=513 comm="init" name="schedtune.sched_boost_no_override" scontext=u:r:vendor_init:s0 tcontext=u:object_r:device:s0 tclass=file permissive=0
+[   10.229364] init: Command 'write /dev/stune/top-app/schedtune.sched_boost_no_override 1' action=init (/vendor/etc/init/hw/init.target.rc:32) took 0ms and failed: Unable to write to file '/dev/stune/top-app/schedtune.sched_boost_no_override': open() failed: Permission denied
+[   10.229786] audit: type=1400 audit(93179469.049:7): avc:  denied  { create } for  pid=513 comm="init" name="schedtune.colocate" scontext=u:r:vendor_init:s0 tcontext=u:object_r:device:s0 tclass=file permissive=0
+[   10.229865] init: Command 'write /dev/stune/schedtune.colocate 0' action=init (/vendor/etc/init/hw/init.target.rc:33) took 0ms and failed: Unable to write to file '/dev/stune/schedtune.colocate': open() failed: Permission denied
+[   10.230300] audit: type=1400 audit(93179469.059:8): avc:  denied  { create } for  pid=513 comm="init" name="schedtune.colocate" scontext=u:r:vendor_init:s0 tcontext=u:object_r:device:s0 tclass=file permissive=0
+[   10.230373] init: Command 'write /dev/stune/background/schedtune.colocate 0' action=init (/vendor/etc/init/hw/init.target.rc:34) took 0ms and failed: Unable to write to file '/dev/stune/background/schedtune.colocate': open() failed: Permission denied
+[   10.231302] audit: type=1400 audit(93179469.059:9): avc:  denied  { create } for  pid=513 comm="init" name="schedtune.colocate" scontext=u:r:vendor_init:s0 tcontext=u:object_r:device:s0 tclass=file permissive=0
+[   10.231403] init: Command 'write /dev/stune/foreground/schedtune.colocate 0' action=init (/vendor/etc/init/hw/init.target.rc:36) took 0ms and failed: Unable to write to file '/dev/stune/foreground/schedtune.colocate': open() failed: Permission denied
+[   10.231899] audit: type=1400 audit(93179469.059:10): avc:  denied  { create } for  pid=513 comm="init" name="schedtune.colocate" scontext=u:r:vendor_init:s0 tcontext=u:object_r:device:s0 tclass=file permissive=0
+[   10.232059] init: Command 'write /dev/stune/top-app/schedtune.colocate 1' action=init (/vendor/etc/init/hw/init.target.rc:37) took 0ms and failed: Unable to write to file '/dev/stune/top-app/schedtune.colocate': open() failed: Permission denied
+[   10.232089] init: processing action (init) from (/vendor/etc/init/hw/init.target.rc:61)
+[   10.232576] init: processing action (init) from (/system/etc/init/audioserver.rc:20)
+[   10.233079] init: processing action (init) from (/system/etc/init/lineage-iosched.rc:1)
+[   10.233972] init: Service 'servicemanager' (pid 531) exited with status 255
+[   10.233986] init: Sending signal 9 to service 'servicemanager' (pid 531) process group...
+[   10.234074] libprocessgroup: Successfully killed process cgroup uid 1000 pid 531 in 0ms
+[   10.234296] init: starting service 'zygote'...
+[   10.235788] init: Created socket '/dev/socket/zygote', mode 660, user 0, group 1000
+[   10.235933] init: starting service 'audioserver'...
+[   10.235984] init: Created socket '/dev/socket/usap_pool_primary', mode 660, user 0, group 1000
+[   10.237563] init: starting service 'media'...
+[   10.238967] logd.auditd: start
+[   10.238985] logd.klogd: 10238975308
+[   10.239436] init: starting service 'surfaceflinger'...
+[   10.241178] init: Command 'restart inputflinger' action=onrestart (<Service 'servicemanager' onrestart>:6) took 0ms and failed: service inputflinger not found
+[   10.241180] init: Failed to bind socket 'pdx/system/vr/display/client': No such file or directory
+[   10.241330] init: Failed to bind socket 'pdx/system/vr/display/manager': No such file or directory
+[   10.241337] init: starting service 'drm'...
+[   10.241465] init: Failed to bind socket 'pdx/system/vr/display/vsync': No such file or directory
+[   10.243136] init: starting service 'cameraserver'...
+[   10.244155] init: couldn't write 543 to /dev/cpuset/camera-daemon/tasks: No such file or directory
+[   10.244668] init: starting service 'keystore'...
+[   10.246288] init: starting service 'gatekeeperd'...
+[   10.247890] init: Command 'restart thermalservice' action=onrestart (<Service 'servicemanager' onrestart>:11) took 0ms and failed: service thermalservice not found
+[   10.248175] init: processing action (init) from (/system/etc/init/lineage-system.rc:2)
+[   10.248213] init: processing action (init) from (/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.xiaomi_sdm660.rc:1)
+[   10.249740] init: processing action (init) from (/vendor/etc/init/android.hardware.keymaster@4.0-service-qti.rc:1)
+[   10.251559] init: starting service 'keymaster-4-0'...
+[   10.253031] init: processing action (init) from (/vendor/etc/init/vendor.lineage.livedisplay@2.0-service-sysfs.rc:1)
+[   10.253810] init: processing action (StartBoringSslSelfTest) from (<Builtin Action>:0)
+[   10.254855] init: processing action (MixHwrngIntoLinuxRng) from (<Builtin Action>:0)
+[   10.301778] init: Mixed 512 bytes from /dev/hw_random into /dev/urandom
+[   10.301854] init: processing action (InitBinder) from (<Builtin Action>:0)
+[   10.330803] init: #00 pc 000000000006d004  /system/bin/init (android::init::InitFatalReboot()+80)
+[   10.330822] init: #01 pc 000000000006d294  /system/bin/init (_ZZN7android4init27InstallRebootSignalHandlersEvENK4$_16clEi+28)
+[   10.330832] init: #02 pc 000000000006d274  /system/bin/init (_ZZN7android4init27InstallRebootSignalHandlersEvEN4$_168__invokeEi+8)
+[   10.330840] init: #03 pc 00000000000005ac  [vdso:0000fff659900000] (__kernel_rt_sigreturn)
+[   10.330848] init: #04 pc 0000000000081f70  /system/lib64/bootstrap/libc.so (abort+156)
+[   10.330856] init: #05 pc 00000000000089f8  /system/lib64/liblog.so (__android_log_assert+324)
+[   10.330865] init: #06 pc 000000000007d8b0  /system/lib64/libbinder.so (android::ProcessState::ProcessState(char const*)+400)
+[   10.330873] init: #07 pc 000000000007d6a0  /system/lib64/libbinder.so (android::ProcessState::self()+112)
+[   10.330882] init: #08 pc 000000000005036c  /system/bin/init (android::init::InitBinder(android::init::BuiltinArguments const&)+36)
+[   10.330893] init: #09 pc 000000000003bcd0  /system/bin/init (_ZN7android4init18RunBuiltinFunctionERKNSt3__18functionIFNS0_6ResultINS1_9monostateEEERKNS0_16BuiltinArgumentsEEEERKNS1_6vectorINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENSH_ISJ_EEEERKSJ_+248)
+[   10.330903] init: #10 pc 000000000003bf38  /system/bin/init (android::init::Command::InvokeFunc(android::init::Subcontext*) const+96)
+[   10.330911] init: #11 pc 000000000003d1a0  /system/bin/init (android::init::Action::ExecuteCommand(android::init::Command const&) const+68)
+[   10.330919] init: #12 pc 000000000003d0ac  /system/bin/init (android::init::Action::ExecuteOneCommand(unsigned long) const+316)
+[   10.330928] init: #13 pc 000000000003a348  /system/bin/init (android::init::ActionManager::ExecuteOneCommand()+556)
+[   10.330935] init: #14 pc 000000000004f330  /system/bin/init (android::init::SecondStageMain(int, char**)+7808)
+[   10.330942] init: #15 pc 000000000002418c  /system/bin/init (main+304)
+[   10.330950] init: #16 pc 000000000007d780  /system/lib64/bootstrap/libc.so (__libc_init+108)
+[   10.330956] init: Reboot ending, jumping to kernel
+[   10.417305] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.417435] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.417490] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.417555] DEBUG: Revision: '0'
+[   10.417588] DEBUG: ABI: 'arm64'
+[   10.417690] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.417742] DEBUG: pid: 532, tid: 532, name: hwservicemanage  >>> /system/bin/hwservicemanager <<<
+[   10.417775] DEBUG: uid: 1000
+[   10.417814] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.417874] DEBUG: Abort message: 'Failed to setup binder polling: -9 (Unknown error -9)'
+[   10.417963] DEBUG:     x0  0000000000000000  x1  0000000000000214  x2  0000000000000006  x3  0000fffffa94b490
+[   10.418008] DEBUG:     x4  ff73716e6f6f7452  x5  ff73716e6f6f7452  x6  ff73716e6f6f7452  x7  7f7f7f7f7f7f7f7f
+[   10.418049] DEBUG:     x8  00000000000000f0  x9  e53c55ccb66f17a0  x10 0000000000000001  x11 0000000000000000
+[   10.418089] DEBUG:     x12 fffffff0ffffffdf  x13 ffffffffffffffff  x14 0000000000000004  x15 ffffffffffffffff
+[   10.418129] DEBUG:     x16 0000e997b81748c0  x17 0000e997b81523b0  x18 0000e997b928a000  x19 0000000000000214
+[   10.418169] DEBUG:     x20 0000000000000214  x21 00000000ffffffff  x22 0000e997b7447808  x23 0000e997b880c020
+[   10.418208] DEBUG:     x24 0000000000000000  x25 0000000000000000  x26 0000000000000000  x27 0000000000000000
+[   10.418248] DEBUG:     x28 0000000000000000  x29 0000fffffa94b530
+[   10.418323] DEBUG:     sp  0000fffffa94b470  lr  0000e997b8105f48  pc  0000e997b8105f74
+[   10.424881] DEBUG: 
+[   10.424895] DEBUG: backtrace:
+[   10.424984] DEBUG:       #00 pc 0000000000081f74  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.425040] DEBUG:       #01 pc 00000000000089f8  /system/lib64/liblog.so (__android_log_assert+324) (BuildId: fa7cbba17f5086fc8671eb6757477dd0)
+[   10.425140] DEBUG:       #02 pc 0000000000056aa4  /system/lib64/libhidlbase.so (android::hardware::setupBinderPolling()+120) (BuildId: 22cf05c5c6786bd59f2bc2b7d4104821)
+[   10.425219] DEBUG:       #03 pc 000000000000955c  /system/bin/hwservicemanager (HwBinderCallback::setupTo(android::sp<android::Looper> const&)+108) (BuildId: 049b2ed9bd7892153600a44188a53c7b)
+[   10.425277] DEBUG:       #04 pc 0000000000009470  /system/bin/hwservicemanager (main+1056) (BuildId: 049b2ed9bd7892153600a44188a53c7b)
+[   10.425327] DEBUG:       #05 pc 000000000007d780  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+108) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.434784] type=1400 audit(93179469.259:11): avc: denied { read } for comm="crash_dump64" name="status" dev="selinuxfs" ino=19 scontext=u:r:crash_dump:s0 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0
+[   10.437332] logd: logdr: UID=1000 GID=1000 PID=553 n tail=50 logMask=8 pid=532 start=0ns timeout=0ns
+[   10.437767] logd: logdr: UID=1000 GID=1000 PID=553 n tail=50 logMask=1 pid=532 start=0ns timeout=0ns
+[   10.438144] logd: logdr: UID=1000 GID=1000 PID=553 n tail=0 logMask=8 pid=532 start=0ns timeout=0ns
+[   10.438369] logd: logdr: UID=1000 GID=1000 PID=553 n tail=0 logMask=1 pid=532 start=0ns timeout=0ns
+[   10.454615] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.454744] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.454811] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.454844] DEBUG: Revision: '0'
+[   10.454875] DEBUG: ABI: 'arm64'
+[   10.454996] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.455047] DEBUG: pid: 546, tid: 546, name: android.hardwar  >>> /vendor/bin/hw/android.hardware.keymaster@4.0-service-qti <<<
+[   10.455080] DEBUG: uid: 1000
+[   10.455120] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.455179] DEBUG: Abort message: 'Could not setThreadPoolConfiguration: -9'
+[   10.455553] DEBUG:     x0  0000000000000000  x1  0000000000000222  x2  0000000000000006  x3  0000ffffe8bcce40
+[   10.455609] DEBUG:     x4  fefff0b9ff73716e  x5  fefff0b9ff73716e  x6  fefff0b9ff73716e  x7  7f7fffff7f7f7f7f
+[   10.455652] DEBUG:     x8  00000000000000f0  x9  3fce0b0aca470aad  x10 0000000000000001  x11 0000000000000000
+[   10.455746] DEBUG:     x12 fffffff0ffffffdf  x13 ffffffffffffffff  x14 0000000000000004  x15 ffffffffffffffff
+[   10.455788] DEBUG:     x16 0000f1bb598c78c0  x17 0000f1bb598a53b0  x18 0000f1bb5add0000  x19 0000000000000222
+[   10.455828] DEBUG:     x20 0000000000000222  x21 00000000ffffffff  x22 0000000000000001  x23 0000000000000000
+[   10.456008] DEBUG:     x24 0000000000000000  x25 0000000000000000  x26 0000000000000000  x27 0000000000000000
+[   10.456053] DEBUG:     x28 0000000000000000  x29 0000ffffe8bccee0
+[   10.456092] DEBUG:     sp  0000ffffe8bcce20  lr  0000f1bb59858f48  pc  0000f1bb59858f74
+[   10.463749] DEBUG: 
+[   10.463765] DEBUG: backtrace:
+[   10.463856] DEBUG:       #00 pc 0000000000081f74  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.463913] DEBUG:       #01 pc 00000000000089f8  /system/lib64/liblog.so (__android_log_assert+324) (BuildId: fa7cbba17f5086fc8671eb6757477dd0)
+[   10.463997] DEBUG:       #02 pc 0000000000056984  /system/lib64/vndk-sp-29/libhidlbase.so (android::hardware::configureBinderRpcThreadpool(unsigned long, bool)+176) (BuildId: f51ee05d538b766da4fefb980fe5f904)
+[   10.464080] DEBUG:       #03 pc 0000000000001078  /vendor/bin/hw/android.hardware.keymaster@4.0-service-qti (main+40) (BuildId: 032c2a1cc9cf9f0abd71aaf754f71b4b)
+[   10.464133] DEBUG:       #04 pc 000000000007d780  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+108) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.474995] type=1400 audit(93179469.259:12): avc: denied { read } for comm="crash_dump64" name="status" dev="selinuxfs" ino=19 scontext=u:r:crash_dump:s0 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0
+[   10.475022] type=1400 audit(93179469.299:13): avc: denied { ptrace } for comm="crash_dump64" scontext=u:r:crash_dump:s0 tcontext=u:r:keystore:s0 tclass=process permissive=0
+[   10.486073] logd: logdr: UID=1000 GID=1000 PID=565 n tail=50 logMask=8 pid=546 start=0ns timeout=0ns
+[   10.486600] logd: logdr: UID=1000 GID=1000 PID=565 n tail=50 logMask=1 pid=546 start=0ns timeout=0ns
+[   10.487108] logd: logdr: UID=1000 GID=1000 PID=565 n tail=0 logMask=8 pid=546 start=0ns timeout=0ns
+[   10.487353] logd: logdr: UID=1000 GID=1000 PID=565 n tail=0 logMask=1 pid=546 start=0ns timeout=0ns
+[   10.539228] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.539295] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.539329] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.539350] DEBUG: Revision: '0'
+[   10.539370] DEBUG: ABI: 'arm64'
+[   10.539431] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.539460] DEBUG: pid: 541, tid: 541, name: surfaceflinger  >>> /system/bin/surfaceflinger <<<
+[   10.539480] DEBUG: uid: 1000
+[   10.539504] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.539537] DEBUG: Abort message: 'Could not setThreadPoolConfiguration: -9'
+[   10.539568] DEBUG:     x0  0000000000000000  x1  000000000000021d  x2  0000000000000006  x3  0000ffffe88a3890
+[   10.539593] DEBUG:     x4  0000000000000000  x5  0000000000000000  x6  0000000000000000  x7  7f7fff7f7f7f7f7f
+[   10.539617] DEBUG:     x8  00000000000000f0  x9  8d26044f93c78556  x10 0000000000000001  x11 0000000000000000
+[   10.539640] DEBUG:     x12 fffffff0ffffffdf  x13 0000000000000000  x14 0000000000000004  x15 ffffffffffffffff
+[   10.539665] DEBUG:     x16 0000eb2f7d63c8c0  x17 0000eb2f7d61a3b0  x18 0000eb2f7eb2c000  x19 000000000000021d
+[   10.539688] DEBUG:     x20 000000000000021d  x21 00000000ffffffff  x22 0000000000000001  x23 0000000000000000
+[   10.539712] DEBUG:     x24 0000000000000000  x25 0000000000000000  x26 0000000000000000  x27 0000000000000000
+[   10.539734] DEBUG:     x28 0000000000000000  x29 0000ffffe88a3930
+[   10.539756] DEBUG:     sp  0000ffffe88a3870  lr  0000eb2f7d5cdf48  pc  0000eb2f7d5cdf74
+[   10.542994] DEBUG: 
+[   10.543005] DEBUG: backtrace:
+[   10.543063] DEBUG:       #00 pc 0000000000081f74  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.543100] DEBUG:       #01 pc 00000000000089f8  /system/lib64/liblog.so (__android_log_assert+324) (BuildId: fa7cbba17f5086fc8671eb6757477dd0)
+[   10.543148] DEBUG:       #02 pc 00000000000569e4  /system/lib64/libhidlbase.so (android::hardware::configureBinderRpcThreadpool(unsigned long, bool)+176) (BuildId: 22cf05c5c6786bd59f2bc2b7d4104821)
+[   10.543179] DEBUG:       #03 pc 0000000000003080  /system/bin/surfaceflinger (main+48) (BuildId: b78b8993428f334aea26a30d4e6545bc)
+[   10.543208] DEBUG:       #04 pc 000000000007d780  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+108) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.579201] logd: logdr: UID=1000 GID=1003 PID=577 n tail=50 logMask=8 pid=541 start=0ns timeout=0ns
+[   10.579666] logd: logdr: UID=1000 GID=1003 PID=577 n tail=50 logMask=1 pid=541 start=0ns timeout=0ns
+[   10.580198] logd: logdr: UID=1000 GID=1003 PID=577 n tail=0 logMask=8 pid=541 start=0ns timeout=0ns
+[   10.580539] logd: logdr: UID=1000 GID=1003 PID=577 n tail=0 logMask=1 pid=541 start=0ns timeout=0ns
+[   10.630562] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.630686] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.630756] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.630791] DEBUG: Revision: '0'
+[   10.630823] DEBUG: ABI: 'arm'
+[   10.630926] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.630977] DEBUG: pid: 542, tid: 542, name: drmserver  >>> /system/bin/drmserver <<<
+[   10.631010] DEBUG: uid: 1019
+[   10.631049] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.631110] DEBUG: Abort message: 'Binder driver could not be opened.  Terminating.'
+[   10.631160] DEBUG:     r0  00000000  r1  0000021e  r2  00000006  r3  ffb0cfd8
+[   10.631202] DEBUG:     r4  ffb0cfec  r5  ffb0cfd0  r6  0000021e  r7  0000016b
+[   10.631247] DEBUG:     r8  ffb0cfe8  r9  ffb0cfd8  r10 ffb0d008  r11 ffb0cff8
+[   10.631293] DEBUG:     ip  0000021e  sp  ffb0cfa8  lr  f63a06e3  pc  f63a06f6
+[   10.673511] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.673640] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.673703] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.673742] DEBUG: Revision: '0'
+[   10.673780] DEBUG: ABI: 'arm'
+[   10.673891] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.673949] DEBUG: pid: 543, tid: 543, name: cameraserver  >>> /system/bin/cameraserver <<<
+[   10.673992] DEBUG: uid: 1047
+[   10.674036] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.674094] DEBUG: Abort message: 'Could not setThreadPoolConfiguration: -9'
+[   10.674116] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.674149] DEBUG:     r0  00000000  r1  0000021f  r2  00000006  r3  ffa32878
+[   10.674198] DEBUG:     r4  ffa3288c  r5  ffa32870  r6  0000021f  r7  0000016b
+[   10.674216] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.674246] DEBUG:     r8  ffa32888  r9  ffa32878  r10 ffa328a8  r11 ffa32898
+[   10.674279] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.674297] DEBUG:     ip  0000021f  sp  ffa32848  lr  ef6df6e3  pc  ef6df6f6
+[   10.674319] DEBUG: Revision: '0'
+[   10.674356] DEBUG: ABI: 'arm'
+[   10.674455] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.674512] DEBUG: pid: 537, tid: 537, name: mediaserver  >>> /system/bin/mediaserver <<<
+[   10.674550] DEBUG: uid: 1013
+[   10.674593] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.674653] DEBUG: Abort message: 'Binder driver could not be opened.  Terminating.'
+[   10.674706] DEBUG:     r0  00000000  r1  00000219  r2  00000006  r3  ffcf5fc8
+[   10.674755] DEBUG:     r4  ffcf5fdc  r5  ffcf5fc0  r6  00000219  r7  0000016b
+[   10.674803] DEBUG:     r8  ffcf5fd8  r9  ffcf5fc8  r10 ffcf5ff8  r11 ffcf5fe8
+[   10.674852] DEBUG:     ip  00000219  sp  ffcf5f98  lr  f36e56e3  pc  f36e56f6
+[   10.743779] DEBUG: 
+[   10.743790] DEBUG: backtrace:
+[   10.743854] DEBUG:       #00 pc 0005f6f6  /apex/com.android.runtime/lib/bionic/libc.so (abort+166) (BuildId: 0ed890fabaa2d5c71dbd8eea0c83fadd)
+[   10.743889] DEBUG:       #01 pc 00005a29  /system/lib/liblog.so (__android_log_assert+176) (BuildId: 9f8518c1d5716a038803529c30edacf5)
+[   10.743986] DEBUG:       #02 pc 000536ed  /system/lib/libbinder.so (android::ProcessState::ProcessState(char const*)+268) (BuildId: 4bd7635f4bbe6f2e49c9186353c88d60)
+[   10.744032] DEBUG:       #03 pc 00053585  /system/lib/libbinder.so (android::ProcessState::self()+68) (BuildId: 4bd7635f4bbe6f2e49c9186353c88d60)
+[   10.744077] DEBUG:       #04 pc 00004061  /system/bin/drmserver (main+24) (BuildId: 9e422c0bf065307dc18bdcd8b91c3792)
+[   10.744110] DEBUG:       #05 pc 00059d1f  /apex/com.android.runtime/lib/bionic/libc.so (__libc_init+66) (BuildId: 0ed890fabaa2d5c71dbd8eea0c83fadd)
+[   10.744139] DEBUG:       #06 pc 00004033  /system/bin/drmserver (_start_main+42) (BuildId: 9e422c0bf065307dc18bdcd8b91c3792)
+[   10.744163] DEBUG:       #07 pc 00004456  <anonymous:f6eec000>
+[   10.766652] logd: logdr: UID=1019 GID=1019 PID=586 n tail=50 logMask=8 pid=542 start=0ns timeout=0ns
+[   10.767327] logd: logdr: UID=1019 GID=1019 PID=586 n tail=50 logMask=1 pid=542 start=0ns timeout=0ns
+[   10.767947] logd: logdr: UID=1019 GID=1019 PID=586 n tail=0 logMask=8 pid=542 start=0ns timeout=0ns
+[   10.768377] logd: logdr: UID=1019 GID=1019 PID=586 n tail=0 logMask=1 pid=542 start=0ns timeout=0ns
+[   10.770001] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.770281] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.770351] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.770391] DEBUG: Revision: '0'
+[   10.770423] DEBUG: ABI: 'arm64'
+[   10.770554] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.770621] DEBUG: pid: 535, tid: 535, name: app_process64  >>> /system/bin/app_process64 <<<
+[   10.770661] DEBUG: uid: 0
+[   10.770707] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.770790] DEBUG: Abort message: 'Error creating cache dir /data/dalvik-cache/arm64 : No such file or directory'
+[   10.770848] DEBUG:     x0  0000000000000000  x1  0000000000000217  x2  0000000000000006  x3  0000ffffebe2e110
+[   10.770933] DEBUG:     x4  0000000000000000  x5  0000000000000000  x6  0000000000000000  x7  ffffff7f7f7f7f7f
+[   10.770998] DEBUG:     x8  00000000000000f0  x9  a2167c770d5a8b03  x10 0000000000000001  x11 0000000000000000
+[   10.771047] DEBUG:     x12 fffffff0ffffffdf  x13 0000000000000000  x14 0000000000000004  x15 ffffffffffffffff
+[   10.771087] DEBUG:     x16 0000e64bfeda28c0  x17 0000e64bfed803b0  x18 0000e64c0064a000  x19 0000000000000217
+[   10.771127] DEBUG:     x20 0000000000000217  x21 00000000ffffffff  x22 0000c7e0e3fdcaf0  x23 0000c7e0e3fdcfdc
+[   10.771168] DEBUG:     x24 0000c7e0e3fe2088  x25 0000c7e0e3fdcb05  x26 0000000000000004  x27 0000ffffebe30758
+[   10.771206] DEBUG:     x28 0000000000000005  x29 0000ffffebe2e1b0
+[   10.771243] DEBUG:     sp  0000ffffebe2e0f0  lr  0000e64bfed33f48  pc  0000e64bfed33f74
+[   10.773204] DEBUG: 
+[   10.773218] DEBUG: backtrace:
+[   10.773295] DEBUG:       #00 pc 0000000000081f74  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.773349] DEBUG:       #01 pc 00000000000089f8  /system/lib64/liblog.so (__android_log_assert+324) (BuildId: fa7cbba17f5086fc8671eb6757477dd0)
+[   10.773405] DEBUG:       #02 pc 00000000000036d0  /system/bin/app_process64 (main+1664) (BuildId: e7b904a71a1cdf25c7a6206f850cf378)
+[   10.773457] DEBUG:       #03 pc 000000000007d780  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+108) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.796368] DEBUG: *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+[   10.796500] DEBUG: LineageOS Version: 'kek-17.1-20201025-UNOFFICIAL-lavender'
+[   10.796548] DEBUG: Build fingerprint: 'xiaomi/lavender/lavender:9/PKQ1.180904.001/V10.3.6.0.PFGMIXM:user/release-keys'
+[   10.796588] DEBUG: Revision: '0'
+[   10.796623] DEBUG: ABI: 'arm64'
+[   10.796723] DEBUG: Timestamp: 1972-12-14 11:11:09+0000
+[   10.796773] DEBUG: pid: 536, tid: 536, name: audioserver  >>> /system/bin/audioserver <<<
+[   10.796809] DEBUG: uid: 1041
+[   10.796851] DEBUG: signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+[   10.796905] DEBUG: Abort message: 'Could not setThreadPoolConfiguration: -9'
+[   10.796953] DEBUG:     x0  0000000000000000  x1  0000000000000218  x2  0000000000000006  x3  0000fffff6ed1720
+[   10.796996] DEBUG:     x4  fefff581ff73716e  x5  fefff581ff73716e  x6  fefff581ff73716e  x7  7f7fffff7f7f7f7f
+[   10.797041] DEBUG:     x8  00000000000000f0  x9  2fbc6804bec73db1  x10 0000000000000001  x11 0000000000000000
+[   10.797083] DEBUG:     x12 fffffff0ffffffdf  x13 ffffffffffffffff  x14 0000000000000004  x15 ffffffffffffffff
+[   10.797129] DEBUG:     x16 0000f68305fb28c0  x17 0000f68305f903b0  x18 0000f683089ce000  x19 0000000000000218
+[   10.797170] DEBUG:     x20 0000000000000218  x21 00000000ffffffff  x22 0000000000000001  x23 0000000000000000
+[   10.797220] DEBUG:     x24 0000f6830828b020  x25 0000000000000000  x26 0000000000000000  x27 0000000000000000
+[   10.797258] DEBUG:     x28 0000000000000000  x29 0000fffff6ed17c0
+[   10.797299] DEBUG:     sp  0000fffff6ed1700  lr  0000f68305f43f48  pc  0000f68305f43f74
+[   10.802914] DEBUG: 
+[   10.802933] DEBUG: backtrace:
+[   10.803009] DEBUG:       #00 pc 0000000000081f74  /apex/com.android.runtime/lib64/bionic/libc.so (abort+160) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.803067] DEBUG:       #01 pc 00000000000089f8  /system/lib64/liblog.so (__android_log_assert+324) (BuildId: fa7cbba17f5086fc8671eb6757477dd0)
+[   10.803145] DEBUG:       #02 pc 00000000000569e4  /system/lib64/libhidlbase.so (android::hardware::configureBinderRpcThreadpool(unsigned long, bool)+176) (BuildId: 22cf05c5c6786bd59f2bc2b7d4104821)
+[   10.803199] DEBUG:       #03 pc 00000000000023cc  /system/bin/audioserver (main.cfi+864) (BuildId: d2bf2a910d4985f0b4429e724d6aeddd)
+[   10.803250] DEBUG:       #04 pc 000000000007d780  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+108) (BuildId: bf14cf7a62d1f91755beddd4a937354d)
+[   10.827380] DEBUG: 
+[   10.827394] DEBUG: backtrace:
+[   10.827460] DEBUG:       #00 pc 0005f6f6  /apex/com.android.runtime/lib/bionic/libc.so (abort+166) (BuildId: 0ed890fabaa2d5c71dbd8eea0c83fadd)
+[   10.827499] DEBUG:       #01 pc 00005a29  /system/lib/liblog.so (__android_log_assert+176) (BuildId: 9f8518c1d5716a038803529c30edacf5)
+[   10.827551] DEBUG:       #02 pc 0003b237  /system/lib/libhidlbase.so (android::hardware::configureBinderRpcThreadpool(unsigned int, bool)+94) (BuildId: 671ddb65ed22ae93da53d14562e1ecd4)
+[   10.827602] DEBUG:       #03 pc 00001063  /system/bin/cameraserver (main+26) (BuildId: 7590fe8c3c73120a452ee2fde9dfe1b5)
+[   10.827652] DEBUG:       #04 pc 00059d1f  /apex/com.android.runtime/lib/bionic/libc.so (__libc_init+66) (BuildId: 0ed890fabaa2d5c71dbd8eea0c83fadd)
+[   10.827690] DEBUG:       #05 pc 00001033  /system/bin/cameraserver (_start_main+42) (BuildId: 7590fe8c3c73120a452ee2fde9dfe1b5)
+[   10.827721] DEBUG:       #06 pc 00004456  <anonymous:f1ae3000>
+[   10.839032] logd: logdr: UID=0 GID=0 PID=601 n tail=50 logMask=8 pid=535 start=0ns timeout=0ns
+[   10.839941] logd: logdr: UID=0 GID=0 PID=601 n tail=50 logMask=1 pid=535 start=0ns timeout=0ns
+[   10.841258] logd: logdr: UID=0 GID=0 PID=601 n tail=0 logMask=8 pid=535 start=0ns timeout=0ns
+[   10.841924] logd: logdr: UID=0 GID=0 PID=601 n tail=0 logMask=1 pid=535 start=0ns timeout=0ns
+[   10.842948] DEBUG: 
+[   10.842989] DEBUG: backtrace:
+[   10.843088] DEBUG:       #00 pc 0005f6f6  /apex/com.android.runtime/lib/bionic/libc.so (abort+166) (BuildId: 0ed890fabaa2d5c71dbd8eea0c83fadd)
+[   10.843129] DEBUG:       #01 pc 00005a29  /system/lib/liblog.so (__android_log_assert+176) (BuildId: 9f8518c1d5716a038803529c30edacf5)
+[   10.843200] DEBUG:       #02 pc 000536ed  /system/lib/libbinder.so (android::ProcessState::ProcessState(char const*)+268) (BuildId: 4bd7635f4bbe6f2e49c9186353c88d60)
+[   10.843237] DEBUG:       #03 pc 00053585  /system/lib/libbinder.so (android::ProcessState::self()+68) (BuildId: 4bd7635f4bbe6f2e49c9186353c88d60)
+[   10.843291] DEBUG:       #04 pc 00001061  /system/bin/mediaserver (main+24) (BuildId: 646885d6509b13770d992a1bd1f986c2)
+[   10.843327] DEBUG:       #05 pc 00059d1f  /apex/com.android.runtime/lib/bionic/libc.so (__libc_init+66) (BuildId: 0ed890fabaa2d5c71dbd8eea0c83fadd)
+[   10.843362] DEBUG:       #06 pc 00001033  /system/bin/mediaserver (_start_main+42) (BuildId: 646885d6509b13770d992a1bd1f986c2)
+[   10.843388] DEBUG:       #07 pc 00004456  <anonymous:f4c89000>
+[   10.860963] logd: logdr: UID=1047 GID=1005 PID=593 n tail=50 logMask=8 pid=543 start=0ns timeout=0ns
+[   10.861863] logd: logdr: UID=1047 GID=1005 PID=593 n tail=50 logMask=1 pid=543 start=0ns timeout=0ns
+[   10.862975] logd: logdr: UID=1047 GID=1005 PID=593 n tail=0 logMask=8 pid=543 start=0ns timeout=0ns
+[   10.863820] logd: logdr: UID=1047 GID=1005 PID=593 n tail=0 logMask=1 pid=543 start=0ns timeout=0ns
+[   10.865098] logd: logdr: UID=1041 GID=1005 PID=610 n tail=50 logMask=8 pid=536 start=0ns timeout=0ns
+[   10.866074] logd: logdr: UID=1041 GID=1005 PID=610 n tail=50 logMask=1 pid=536 start=0ns timeout=0ns
+[   10.867151] logd: logdr: UID=1041 GID=1005 PID=610 n tail=0 logMask=8 pid=536 start=0ns timeout=0ns
+[   10.867919] logd: logdr: UID=1041 GID=1005 PID=610 n tail=0 logMask=1 pid=536 start=0ns timeout=0ns
+[   10.876943] logd: logdr: UID=1013 GID=1005 PID=594 n tail=50 logMask=8 pid=537 start=0ns timeout=0ns
+[   10.878342] logd: logdr: UID=1013 GID=1005 PID=594 n tail=50 logMask=1 pid=537 start=0ns timeout=0ns
+[   10.879047] logd: logdr: UID=1013 GID=1005 PID=594 n tail=0 logMask=8 pid=537 start=0ns timeout=0ns
+[   10.879521] logd: logdr: UID=1013 GID=1005 PID=594 n tail=0 logMask=1 pid=537 start=0ns timeout=0ns
+[   11.390922] mdss_fb_release_all: try to close unopened fb 2! from pid:1 name:init
+[   11.414181] mdss_fb_release_all: try to close unopened fb 1! from pid:1 name:init
+[   11.414239] mdss_fb_release_all: try to close unopened fb 0! from pid:1 name:init
+[   11.415631] reboot: Restarting system with command 'bootloader'
+[   11.415667] Going down for restart now
+[   11.416429] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660l@2:qcom,power-on@800: PMIC@SID2: configuring PON for reset

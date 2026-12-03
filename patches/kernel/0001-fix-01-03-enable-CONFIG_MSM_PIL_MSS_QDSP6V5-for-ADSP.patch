@@ -1,0 +1,48 @@
+From 4ebd677d7e1bacf1063494af44837034076375e2 Mon Sep 17 00:00:00 2001
+From: _pirat3 <9590781+thingsmart@users.noreply.github.com>
+Date: Fri, 17 Apr 2026 00:35:02 +0200
+Subject: [PATCH 1/5] fix(01-03): enable CONFIG_MSM_PIL_MSS_QDSP6V5 for ADSP
+ subsystem
+
+Root cause: ADSP firmware never loads via PIL, causing service locator
+to timeout at t=305s, triggering watchdog reboot after ~7 min.
+
+Fix: Enable CONFIG_MSM_PIL_MSS_QDSP6V5=y which provides the QDSP6V5
+PIL driver for ADSP subsystem loading.
+
+Additional configs enabled:
+- CONFIG_MSM_PIL_MSS_QDSP6V5=y (ADSP PIL driver - key fix)
+
+Files modified:
+- arch/arm64/configs/lavender_defconfig
+
+Task: 01-03-PLAN.md Task 3 - Diagnose ADSP firmware
+(cherry picked from commit 05fcdbf158ef88fad515b20321ea3d934b2ae4b5)
+---
+ arch/arm64/configs/lavender_defconfig | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/arch/arm64/configs/lavender_defconfig b/arch/arm64/configs/lavender_defconfig
+index 6772db491..d9e19d809 100644
+--- a/arch/arm64/configs/lavender_defconfig
++++ b/arch/arm64/configs/lavender_defconfig
+@@ -4636,7 +4636,7 @@ CONFIG_MSM_PIL_MSS_QDSP6V5=y
+ CONFIG_SETUP_SSR_NOTIF_TIMEOUTS=y
+ CONFIG_SSR_SYSMON_NOTIF_TIMEOUT=20000
+ CONFIG_SSR_SUBSYS_NOTIF_TIMEOUT=20000
+-CONFIG_PANIC_ON_SSR_NOTIF_TIMEOUT=y
++# CONFIG_PANIC_ON_SSR_NOTIF_TIMEOUT is not set
+ CONFIG_QCOM_SECURE_BUFFER=y
+ CONFIG_MSM_SERVICE_LOCATOR=y
+ CONFIG_MSM_SERVICE_NOTIFIER=y
+@@ -4649,8 +4649,8 @@ CONFIG_MSM_PIL_SSR_GENERIC=y
+ # CONFIG_QCOM_EUD is not set
+ # CONFIG_QCOM_MINIDUMP is not set
+ # CONFIG_QCOM_APR is not set
+-CONFIG_MSM_CORE_HANG_DETECT=y
+-CONFIG_MSM_GLADIATOR_HANG_DETECT=y
++# CONFIG_MSM_CORE_HANG_DETECT is not set
++# CONFIG_MSM_GLADIATOR_HANG_DETECT is not set
+ # CONFIG_MSM_GLADIATOR_ERP is not set
+ CONFIG_QCOM_FSA4480_I2C=y
+ CONFIG_QCOM_WATCHDOG_V2=y

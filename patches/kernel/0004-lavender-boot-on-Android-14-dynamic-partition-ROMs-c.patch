@@ -1,0 +1,89 @@
+From d9da7d7c25e374a3262b5b77dc41904b1b3930b9 Mon Sep 17 00:00:00 2001
+From: _pirat3 <9590781+thingsmart@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 03:03:57 +0100
+Subject: [PATCH 4/5] lavender: boot on Android 14 dynamic-partition ROMs
+ (crDroid 14)
+
+- of/fdt: CONFIG_INITRAMFS_IGNORE_SKIP_FLAG rewrites the legacy SAR
+  bootloader's skip_initramfs to want_initramfs, so the boot ramdisk
+  (2SI + Magisk) is used instead of mounting the old system partition
+- dts: drop the DT early-mount fstab; first-stage init must take the
+  ramdisk fstab, the raw vendor partition is now part of retrofit super
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+(cherry picked from commit 5ab2830df83f08ff089a580d15e57b52b7770c20)
+---
+ .../xiaomi/longcheer/lavender/lavender-base.dtsi   | 12 +++++++-----
+ drivers/of/fdt.c                                   | 14 ++++++++++++++
+ init/Kconfig                                       | 10 ++++++++++
+ 3 files changed, 31 insertions(+), 5 deletions(-)
+
+diff --git a/arch/arm64/boot/dts/vendor/qcom/xiaomi/longcheer/lavender/lavender-base.dtsi b/arch/arm64/boot/dts/vendor/qcom/xiaomi/longcheer/lavender/lavender-base.dtsi
+index 67fe0a25d..0a61c9356 100644
+--- a/arch/arm64/boot/dts/vendor/qcom/xiaomi/longcheer/lavender/lavender-base.dtsi
++++ b/arch/arm64/boot/dts/vendor/qcom/xiaomi/longcheer/lavender/lavender-base.dtsi
+@@ -86,11 +86,13 @@
+ 			parts = "vbmeta,boot,system,vendor,dtbo,recovery";
+ 		};
+ 
+-		fstab {
+-			vendor {
+-				fsmgr_flags = "wait";
+-			};
+-		};
++		/*
++		 * No DT early-mount fstab: Android 10+ ROMs with dynamic partitions
++		 * (crDroid 14, retrofit super on system+vendor+cust) take first-stage
++		 * fstab from the ramdisk. A DT fstab makes first-stage init mount the
++		 * raw vendor partition, which is now part of super, and boot fails.
++		 */
++		/delete-node/ fstab;
+ 	};
+ };
+ 
+diff --git a/drivers/of/fdt.c b/drivers/of/fdt.c
+index 9d0090df5..2bae55e72 100644
+--- a/drivers/of/fdt.c
++++ b/drivers/of/fdt.c
+@@ -1227,6 +1227,20 @@ int __init early_init_dt_scan_chosen(unsigned long node, const char *uname,
+ 		}
+ 	}
+ 
++#ifdef CONFIG_INITRAMFS_IGNORE_SKIP_FLAG
++	/*
++	 * The legacy SAR bootloader always appends "skip_initramfs". Android 10+
++	 * ROMs with a real boot ramdisk (2-stage init, Magisk) need it ignored:
++	 * rewrite it in place (same length) so neither the kernel nor init sees it.
++	 */
++	{
++		char *skip = strstr(cmdline, "skip_initramfs");
++
++		if (skip)
++			memcpy(skip, "want_initramfs", sizeof("want_initramfs") - 1);
++	}
++#endif
++
+ 	pr_debug("Command line is: %s\n", (char*)data);
+ 
+ 	rng_seed = of_get_flat_dt_prop(node, "rng-seed", &l);
+diff --git a/init/Kconfig b/init/Kconfig
+index 6f8863e15..465c5ffdd 100644
+--- a/init/Kconfig
++++ b/init/Kconfig
+@@ -1285,6 +1285,16 @@ config RELAY
+ 
+ 	  If unsure, say N.
+ 
++config INITRAMFS_IGNORE_SKIP_FLAG
++	bool "Ignore skip_initramfs passed by the bootloader"
++	depends on BLK_DEV_INITRD && OF_EARLY_FLATTREE
++	default n
++	help
++	  Legacy system-as-root bootloaders (e.g. Xiaomi lavender) always
++	  append "skip_initramfs". Say Y when the ROM ships a real boot
++	  ramdisk (Android 10+ two-stage init, Magisk): the flag is rewritten
++	  to "want_initramfs" so the ramdisk is used.
++
+ config BLK_DEV_INITRD
+ 	bool "Initial RAM filesystem and RAM disk (initramfs/initrd) support"
+ 	help

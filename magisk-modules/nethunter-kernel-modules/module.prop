@@ -1,0 +1,6 @@
+id=nethunter-kernel-modules
+name=NetHunter kernel modules (ath9k_htc, btusb)
+version=KREL
+versionCode=1
+author=Kali_Nethunter_Redmi-Note-7
+description=ath9k_htc (TP-Link TL-WN722N v1 / AR9271) + btusb (USB Bluetooth dongles) modules + firmware for the lavender NetHunter 4.19 kernel. Loads only on the kernel it was built for.

@@ -1,0 +1,28 @@
+From de1d43085afc9eb3d92cdcd6279ab727dd639374 Mon Sep 17 00:00:00 2001
+From: _pirat3 <9590781+thingsmart@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 00:55:29 +0100
+Subject: [PATCH 3/5] printk: fix inverted userspace kmsg filter
+
+The 'logd: Skipping' check used strncmp() != 0, so every prefixed message
+written to /dev/kmsg (all of Android init's logs) was dropped instead of
+only the logd spam.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+(cherry picked from commit fda018bd9e704de3deb275d9b65e79a748a20fad)
+---
+ kernel/printk/printk.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/kernel/printk/printk.c b/kernel/printk/printk.c
+index 08cb7c189..1959758d6 100644
+--- a/kernel/printk/printk.c
++++ b/kernel/printk/printk.c
+@@ -831,7 +831,7 @@ static ssize_t devkmsg_write(struct kiocb *iocb, struct iov_iter *from)
+ 			line = endp;
+ 			if (strstr(line, "healthd") ||
+ 				strstr(line, "cacert") ||
+-				strncmp(line, "logd: Skipping", sizeof("logd: Skipping")))
++				!strncmp(line, "logd: Skipping", sizeof("logd: Skipping") - 1))
+ 				goto free;
+ 		}
+ 		}

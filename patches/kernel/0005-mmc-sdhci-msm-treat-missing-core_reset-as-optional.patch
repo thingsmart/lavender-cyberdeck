@@ -1,0 +1,36 @@
+From fc2496b1594d632330980851d13e2d7e929419b6 Mon Sep 17 00:00:00 2001
+From: _pirat3 <9590781+thingsmart@users.noreply.github.com>
+Date: Thu, 3 Dec 2026 01:47:53 +0100
+Subject: [PATCH 5/5] mmc: sdhci-msm: treat missing core_reset as optional
+
+lavender's DT has no core_reset; the probe error path left the SD host
+unusable. Warn and continue when reset control is absent (-ENOENT/-ENOTSUPP).
+
+(cherry picked from commit e7f340c4a4833965f6b0683d6c36c74f73e4a4b4)
+---
+ drivers/mmc/host/sdhci-msm.c | 12 +++++++++---
+ 1 file changed, 9 insertions(+), 3 deletions(-)
+
+diff --git a/drivers/mmc/host/sdhci-msm.c b/drivers/mmc/host/sdhci-msm.c
+index 6c11b48f7..377e6b24f 100644
+--- a/drivers/mmc/host/sdhci-msm.c
++++ b/drivers/mmc/host/sdhci-msm.c
+@@ -2205,9 +2205,15 @@ int sdhci_msm_parse_reset_data(struct device *dev,
+ 					"core_reset");
+ 	if (IS_ERR(msm_host->core_reset)) {
+ 		ret = PTR_ERR(msm_host->core_reset);
+-		dev_err(dev, "core_reset unavailable,err = %d\n",
+-				ret);
+-		msm_host->core_reset = NULL;
++		/* core_reset is optional — not all DTs define it */
++		if (ret == -ENOENT || ret == -ENOTSUPP) {
++			dev_warn(dev, "core_reset not in DT, skipping reset control\n");
++			msm_host->core_reset = NULL;
++			ret = 0;
++		} else {
++			dev_err(dev, "core_reset unavailable,err = %d\n", ret);
++			msm_host->core_reset = NULL;
++		}
+ 	}
+ 
+ 	return ret;

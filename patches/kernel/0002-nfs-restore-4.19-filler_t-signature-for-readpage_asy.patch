@@ -1,0 +1,29 @@
+From 6ccd155235004c5831c1ef8659ab4a6c0a24695a Mon Sep 17 00:00:00 2001
+From: _pirat3 <9590781+thingsmart@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 00:03:32 +0100
+Subject: [PATCH 2/5] nfs: restore 4.19 filler_t signature for
+ readpage_async_filler
+
+pagemap.h was reverted to 'typedef int filler_t(void *, struct page *)'
+but fs/nfs/read.c kept the newer 'struct file *' parameter, breaking the
+build with -Werror=incompatible-pointer-types once NFS_FS is enabled.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+(cherry picked from commit 11f6bc6990853489637a3a6c1f82ae827ecb6bfb)
+---
+ fs/nfs/read.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/fs/nfs/read.c b/fs/nfs/read.c
+index afd447ac4..09d5c282f 100644
+--- a/fs/nfs/read.c
++++ b/fs/nfs/read.c
+@@ -354,7 +354,7 @@ struct nfs_readdesc {
+ };
+ 
+ static int
+-readpage_async_filler(struct file *data, struct page *page)
++readpage_async_filler(void *data, struct page *page)
+ {
+ 	struct nfs_readdesc *desc = (struct nfs_readdesc *)data;
+ 	struct nfs_page *new;

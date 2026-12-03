@@ -1,0 +1,164 @@
+bootloader
+total 0
+dr-xr-x---  2 system log      0 1972-12-14 12:04 .
+drwxr-xr-x 10 root   root     0 1972-12-14 12:03 ..
+-r--r-----  1 system log  12020 1972-12-14 12:04 console-ramoops-0
+-r--r-----  1 system log  25809 1972-12-14 12:04 pmsg-ramoops-0
+[    0.158599] qcom_glink_rpm soc:rpm-glink: failed to register early notif -22
+[    0.182970] arm-smmu 16c0000.arm,smmu-anoc2: Couldn't get clock: smmu_aggr2_noc_clk
+[    0.183212] arm-smmu 5100000.arm,smmu-lpass_q6: Couldn't get clock: lpass_q6_smmu_clk
+[    0.183497] arm-smmu cd00000.arm,smmu-mmss: Couldn't get clock: mmss_mnoc_ahb_clk
+[    0.183614] arm-smmu 5040000.arm,smmu-kgsl: Couldn't get clock: gcc_gpu_cfg_ahb_clk
+[    0.183833] arm-smmu 5180000.arm,smmu-turing_q6: Couldn't get clock: turing_q6_smmu_clk
+[    0.184324] Error: Driver 'arm-smmu' is already registered, aborting...
+[    0.187632] i2c-msm-v2 c175000.i2c: error on clk_get(core_clk):-517
+[    0.187649] i2c-msm-v2 c175000.i2c: error probe() failed with err:-517
+[    0.187841] i2c-msm-v2 c176000.i2c: error on clk_get(core_clk):-517
+[    0.187855] i2c-msm-v2 c176000.i2c: error probe() failed with err:-517
+[    0.188058] i2c-msm-v2 c1b6000.i2c: error on clk_get(core_clk):-517
+[    0.188071] i2c-msm-v2 c1b6000.i2c: error probe() failed with err:-517
+[    0.198648] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.198663] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.200620] pcie:pcie_init.
+[    0.229054] arm-smmu 5100000.arm,smmu-lpass_q6: Couldn't get clock: lpass_q6_smmu_clk
+[    0.229417] arm-smmu cd00000.arm,smmu-mmss: Couldn't get clock: mmss_mnoc_ahb_clk
+[    0.229602] arm-smmu 5040000.arm,smmu-kgsl: Couldn't get clock: gcc_gpu_cfg_ahb_clk
+[    0.229886] arm-smmu 5180000.arm,smmu-turing_q6: Couldn't get clock: turing_q6_smmu_clk
+[    0.230189] i2c-msm-v2 c175000.i2c: error on clk_get(core_clk):-517
+[    0.230204] i2c-msm-v2 c175000.i2c: error probe() failed with err:-517
+[    0.230455] i2c-msm-v2 c176000.i2c: error on clk_get(core_clk):-517
+[    0.230470] i2c-msm-v2 c176000.i2c: error probe() failed with err:-517
+[    0.230745] i2c-msm-v2 c1b6000.i2c: error on clk_get(core_clk):-517
+[    0.230759] i2c-msm-v2 c1b6000.i2c: error probe() failed with err:-517
+[    0.230996] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.231007] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.248649] Registered GCC clocks
+[    0.306646] mmcc-sdm660 c8c0000.clock-controller: Registered MMSS clocks
+[    0.322840] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.323311] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.324091] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.324544] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.325151] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.325660] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.326565] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.326587] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.333842] AXI: msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+[    0.333847] ipa ipa_plat_drv_probe:4840 fail to register with bus mgr!
+[    0.337016] msm_bus_fabric_init_driver
+[    0.340047] msm_bus_dev_init_qos: Skipping QOS init for 1
+[    0.340073] msm_bus_dev_init_qos: Skipping QOS init for 727
+[    0.340079] msm_bus_dev_init_qos: Skipping QOS init for 728
+[    0.343097] ipa ipa2_uc_state_check:288 uC interface not initialized
+[    0.343106] ipa ipa_sps_irq_control_all:957 EP (2) not allocated.
+[    0.343109] ipa ipa_sps_irq_control_all:957 EP (5) not allocated.
+[    0.395893] msm_mdss_get_res_byname: 'vbif_nrt_phys' resource not found
+[    0.395931] mdss_mdp_probe+0x1ec/0x1520->msm_dss_ioremap_byname: 'vbif_nrt_phys' msm_mdss_get_res_byname failed
+[    0.396515] mdss_mdp_irq_clk_setup: unable to get core gdsc regulator
+[    0.396686] mdss_mdp_irq_clk_register: unable to get clk: bimc_clk
+[    0.397671] No change in context(0==0), skip
+[    0.405421] mdss_dsi_parse_ctrl_params:4408 Unable to read qcom,display-id, data=(____ptrval____),len=20
+[    0.405502] msm_mdss_get_res_byname: 'dsi_phy_regulator' resource not found
+[    0.405522] mdss_dsi_retrieve_ctrl_resources+0xc8/0x240->msm_dss_ioremap_byname: 'dsi_phy_regulator' msm_mdss_get_res_byname failed
+[    0.405693] Unable to find fb node for device: c994000.qcom,mdss_dsi_ctrl0
+[    0.408414] mdss_dsi_pinctrl_init: failed to get pinctrl
+[    0.408463] mdss_dsi_config_panel: can't find panel node 0:qcom,mdss_dsi_nt36672a_tianma_fhdplus_video:config0:1:none:cfg:single_dsi
+[    0.408468] mdss_dsi_ctrl_probe: panel configuration failed
+[    0.410677] mdss_mdp_splash_parse_dt: splash mem child node is not present
+[    0.411575] qcom-sps-dma c144000.qcom,sps-dma: dma_async_device_register: device has no channels!
+[    0.411627] qcom-sps-dma c184000.qcom,sps-dma: dma_async_device_register: device has no channels!
+[    0.413833] minidump-id not found for modem
+[    0.415507] minidump-id not found for venus
+[    0.415810] minidump-id not found for adsp
+[    0.416309] minidump-id not found for cdsp
+[    0.416790] minidump-id not found for a512_zap
+[    0.429445] sps: BAM device 0x000000000c184000 is not registered yet.
+[    0.452230] Error: Driver 'qcrypto' is already registered, aborting...
+[    0.452607] qcom_ice_get_device_tree_data: No vdd-hba-supply regulator, assuming not needed
+[    0.464205] dwc3 a800000.dwc3: Failed to get clk 'ref': -2
+[    0.469939] usb_qcrndis_init: failed to register diag -17
+[    0.471101] qpnp-pdphy 800f000.qcom,spmi:qcom,pm660@0:qcom,usb-pdphy@1700: usbpd_create failed: -517
+[    0.471389] [synaptics] syna_tcm_module_init (line 3727): Touch IC is not td4320!
+[    0.471396] [synaptics] touch_module_init (line 1319): __init touch module
+[    0.471403] [synaptics] device_module_init (line 718): __init device module
+[    0.471410] [synaptics] testing_module_init (line 2036): __init testing module
+[    0.471414] [synaptics] reflash_module_init (line 2243): __init reflash module
+[    0.471419] [synaptics] recovery_module_init (line 916): __init recovery module
+[    0.471424] [synaptics] zeroflash_module_init (line 1036): __init zeroflash module
+[    0.471429] [synaptics] diag_module_init (line 579): __init diagnostics module
+[    0.491860] kgsl kgsl-3d0: Bus scaling not enabled
+[    0.664461] gf_spi: Macle gf_init failed as fpsensor = 1(2=goodix)
+[    0.667825] No change in context(0==0), skip
+[    0.692272] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [0] = 3072
+[    0.692282] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [1] = 3073
+[    0.692288] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [2] = 3074
+[    0.692293] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 8, cb->name: vfe sid [3] = 3075
+[    0.692988] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 2, cb->name: cpp sid [0] = 2560
+[    0.693649] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 2, cb->name: jpeg_enc0 sid [0] = 2048
+[    0.694372] CAM-SMMU cam_smmu_populate_sids:2129: __debug cnt = 2, cb->name: jpeg_dma sid [0] = 2049
+[    0.701667] msm_actuator_platform_probe:2232 msm_actuator_platform_probe: No/Error Actuator GPIOs
+[    0.706853] msm_camera_config_single_vreg: cam_vdig get failed
+[    1.520068] msm_cci_i2c_read: 956 wait_for_completion_timeout rc = -110
+[    2.320063] msm_cci_flush_queue:181 wait timeout
+[    2.320107] msm_cci_i2c_read_bytes:1052 failed rc -110
+[    2.320127] read_eeprom_memory: read failed
+[    2.320137] msm_eeprom_platform_probe read_eeprom_memory failed
+[    2.335469] msm_camera_config_single_vreg can't disable cam_vdig
+[    2.342022] msm_eeprom_platform_probe failed 2222
+[    2.342627] msm_eeprom_platform_probe failed 2222
+[    2.353379] msm_camera_config_single_vreg: cam_vdig get failed
+[    3.200050] msm_cci_wait: 310 wait for queue: 0
+[    4.000045] msm_cci_flush_queue:181 wait timeout
+[    4.000081] msm_cci_transfer_end: 563 failed rc -110
+[    4.000093] msm_cci_data_queue: 820 failed rc -110
+[    4.000106] msm_camera_cci_i2c_write: line 135 rc = -110
+[    4.020037] read_eeprom_memory: page write failed
+[    4.020049] msm_eeprom_platform_probe read_eeprom_memory failed
+[    4.039343] msm_camera_config_single_vreg can't disable cam_vdig
+[    4.058568] msm_camera_config_single_vreg: cam_vdig get failed
+[    4.880050] msm_cci_i2c_read: 956 wait_for_completion_timeout rc = -110
+[    5.680045] msm_cci_flush_queue:181 wait timeout
+[    5.680080] msm_cci_i2c_read_bytes:1052 failed rc -110
+[    5.680098] read_eeprom_memory: read failed
+[    5.680109] msm_eeprom_platform_probe read_eeprom_memory failed
+[    5.695393] msm_camera_config_single_vreg can't disable cam_vdig
+[    5.712034] msm_camera_config_single_vreg: cam_vdig get failed
+[    6.560051] msm_cci_wait: 310 wait for queue: 0
+[    7.360046] msm_cci_flush_queue:181 wait timeout
+[    7.360079] msm_cci_transfer_end: 563 failed rc -110
+[    7.360091] msm_cci_data_queue: 820 failed rc -110
+[    7.360103] msm_camera_cci_i2c_write: line 135 rc = -110
+[    7.380037] read_eeprom_memory: page write failed
+[    7.380049] msm_eeprom_platform_probe read_eeprom_memory failed
+[    7.399334] msm_camera_config_single_vreg can't disable cam_vdig
+[    7.426587] CAM-SOC msm_camera_get_reg_base:822 err: mem resource vfe_fuse not found
+[    7.426606] CAM-SOC msm_camera_get_res_size:865 err: mem resource vfe_fuse not found
+[    7.427384] msm_vfe48_get_dual_sync_platform_data: dual-vfe-irq not supported !
+[    7.427629] CAM-SOC msm_camera_get_reg_base:822 err: mem resource vfe_fuse not found
+[    7.427643] CAM-SOC msm_camera_get_res_size:865 err: mem resource vfe_fuse not found
+[    7.428149] CAM-SOC msm_camera_get_reg_base:822 err: mem resource msm-cam not found
+[    7.428162] vfe_hw_probe:fail get dual_sync
+[    7.433682] __msm_jpeg_init:1578] Jpeg Device id 0
+[    7.446792] spmi spmi-0: cleanup_irq apid=10 sid=0x0 per=0x13 irq=4
+[    7.463000] sdhci_msm c0c4000.sdhci: unable to acquire core_reset
+[    7.482012] msm-cdc-pinctrl soc:sdw_clk_data_pinctrl: msm_cdc_pinctrl_probe: Cannot get cdc gpio pinctrl:-19
+[    7.482051] msm-cdc-pinctrl soc:wsa_spkr_en1_pinctrl: msm_cdc_pinctrl_probe: Cannot get cdc gpio pinctrl:-19
+[    7.482077] msm-cdc-pinctrl soc:wsa_spkr_en2_pinctrl: msm_cdc_pinctrl_probe: Cannot get cdc gpio pinctrl:-19
+[    7.485284] i2c-msm-v2 c1b6000.i2c: msm_bus_scale_register_client(mstr-id:84):0x13 (ok)
+[    7.500153] i2c-msm-v2 c1b6000.i2c: NACK: slave not responding, ensure its powered: msgs(n:2 cur:0 tx) bc(rx:1 tx:2) mode:FIFO slv_addr:0x3a MSTR_STS:0x0d1300c8 OPER:0x00000010
+[    7.500196] reading version=0 - retry(0)
+[    7.553284] sdhci_msm c084000.sdhci: unable to acquire core_reset
+[    7.570997] dwc3 a800000.dwc3: Failed to get clk 'ref': -2
+[    7.585931] spmi spmi-0: cleanup_irq apid=31 sid=0x0 per=0x41 irq=6
+[    7.587326] debugfs is not enabled in the kernel
+[    7.596931] hdmi_edid_config_override: invalid edid ctrl data
+[    7.597656] dwc3 a800000.dwc3: Failed to get clk 'ref': -2
+[    7.603607] mdss_mdp_splash_parse_dt: splash mem child node is not present
+[    7.605490] mdss_mdp_kcal_store_fb0_ctl panel name tianma nt36672a fhdplus video mode dsi panel
+[    7.605500] mdss_mdp_kcal_store_fb0_ctl panel found...
+[    7.630624] ipa ipa_sps_irq_control_all:957 EP (5) not allocated.
+[    7.630637] ipa ipa2_uc_state_check:293 uC is not loaded
+[    7.640866] Warning: unable to open an initial console.
+[    8.923230] msm-usb-ssphy-qmp c010000.ssphy: USB QMP PHY: Update TYPEC CTRL(2)
+[    9.530286] i2c-msm-v2 c175000.i2c: msm_bus_scale_register_client(mstr-id:86):0x1c (ok)
+[   11.352917] reboot: Restarting system with command 'bootloader'
+[   11.353673] qcom,qpnp-power-on 800f000.qcom,spmi:qcom,pm660l@2:qcom,power-on@800: PMIC@SID2: configuring PON for reset

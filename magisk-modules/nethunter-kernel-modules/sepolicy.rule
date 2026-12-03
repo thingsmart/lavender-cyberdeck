@@ -1,0 +1,3 @@
+# SELinux stays Enforcing (D-11, D-12). Rules are added here only from real
+# avc denials seen with the adapter in use (plan 02-05). Magisk's own domain
+# already allows the insmod in service.sh.

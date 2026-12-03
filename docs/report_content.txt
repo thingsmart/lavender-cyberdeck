@@ -1,0 +1,142 @@
+Porting Kali NetHunter su LineageOS per
+Redmi Note 7 (lavender): Linee Guida
+Tecniche e Criticità
+Introduzione
+Questo documento fornisce una panoramica completa delle criticità, delle soluzioni
+consigliate e delle azioni correttive per il porting di Kali NetHunter su LineageOS nel
+dispositivo Xiaomi Redmi Note 7 (codename "lavender"). È pensato per essere condiviso
+con tutti i membri del team di sviluppo e per facilitare il coordinamento del progetto in
+ottica di best practice e mitigazione rischi.
+
+1. Contesto Tecnico e Motivazioni
+Kali NetHunter è una distribuzione mobile di penetration testing basata su Android,
+pensata per aggiungere strumenti e kernel custom orientati alla sicurezza.
+Redmi Note 7 lavender, pur non essendo un target ufficiale NetHunter, presenta
+device tree e kernel pubblici testati, ma con limitazioni hardware e software
+rilevanti.
+LineageOS rimane la scelta migliore come base OS per la compatibilità massima su
+lavender.
+
+2. Criticità Rilevate
+2.1 Hardware
+• Chip WiFi Qualcomm ATH10K -- Known bug remoteproc crash: il modulo WiFi non
+si ripristina al crash senza reboot completo,[1].
+• Due varianti di camera (BOE/Tianma) -- Incompatibilità kernel, si richiede
+identificazione del panel prima del flash.
+• SDM660 limitations -- RAM 4GB e CPU 660 limitano l'esecuzione di molte tool di
+pentest contemporanee.
+
+2.2 Software
+• LineageOS Non Più Mantenuto,[2] -- Nessun update di sicurezza kernel upstream,
+versioni max Android 11 (18.1).
+• Kernel NetHunter Outdated -- No patch CVE nuove, SELinux policy ferma a 20202021,[3].
+• Dipendenza da Magisk -- Versioni Magisk testate <26, vulnerabilità note.
+• Chroot Kali datato -- Differenze con rolling release, alcune tool potrebbero non
+funzionare o compilare.
+
+2.3 Build/Deployment
+• Kernel patch conflict -- Applicare patch NetHunter su kernel Predator/Team-420
+richiede test e fix manuali.
+• RAM/Storage Build -- Sviluppatori necessitano di almeno 32GB RAM e 100GB storage
+per compilazioni e test.
+• Community support -- Manutenzione e troubleshooting saranno totalmente a
+carico del team di progetto.
+
+3. Contromisure e Adeguamenti Consigliati
+3.1 Hardware
+• Implementare script di auto-ripristino modulo WiFi in post-crash:
+• Identificazione panel camera via comando:
+e flash kernel appropriato (OldCam/NewCam).
+• Limitare l'utilizzo di tool pesanti/in-memory durante il pentesting.
+
+3.2 Software
+1. Limitare target OS a LineageOS 18.1,[4] -- Evitare porting su versioni Android oltre
+11.
+2. Testare Magisk versioni 20-24 -- Validare con NetHunter e prevedere fallback a
+KernelSU.
+3. Prediligere kernel NetHunter precompilato -- Minimizza rischio patch conflict.
+4. Aggiornare manualmente tool Kali e librerie -- Quando possibile, build in chroot
+da PC e trasferire binari.
+5. Verificare SELinux enforcing -- Documentare policy e risolvere denial via
+audit2allow.
+
+3.3 Build/Deployment
+• Salvare log completa di ogni build e consolidare troubleshooting condiviso in repo
+privato interno.
+• Isolare processi di test kernel in device di staging separato prima del roll-out in
+produzione.
+• Documentare chiaramente workaround, bug noti e passi di recovery per crash
+modulo WiFi e camera.
+• Monitorare costantemente CVE kernel Linux 4.4 e aggiornare manualmente
+componenti critiche.
+
+4. Effort Stima e Risorse
+
+Attività
+Setup ambiente build
+Patch kernel
+NetHunter
+Test
+RAM/WiFi/Camera
+Hardening
+Magisk/SELinux
+Manutenzione tool
+Kali
+Documentazione
+
+Tempo
+stimato
+1 settimana
+3-4
+settimane
+2-3
+settimane
+
+Note
+Hardware dedicato consigliato
+Manual patching e test OTA
+Script recovery inclusi
+
+2 settimane
+
+Policy auditing manuale
+
+continuo
+
+Dependency tracking
+
+continuo
+
+Aggiornare ogni
+workaround/problem fixing
+
+Table 1: Stima attività e tempi per il progetto
+
+5. Raccomandazioni Finali
+Prediligere l'utilizzo del port per learning/lab, non per pentesting professionale.
+Se necessario, valutare dispositivi NetHunter ufficialmente supportati (Pixel 4a/5/6,
+OnePlus 7T).
+Inserire questa documentazione come roadmap di progetto per revisioni periodiche
+e audit interni.
+Attuare le misure di mitigazione bug WiFi e kernel in ogni device rilasciato.
+
+Riferimenti
+[1] HackshopBD.com. (2024). Kali Nethunter Kernel for Redmi Note 7/7S (Lavender). https://
+hackshopbd.com/product/nethunter-kernel-for-redmi-note-7-7s-lavender/
+[2] LineageOS Wiki. (2024). lavender - Xiaomi Redmi Note 7. https://wiki.lineageos.org/device
+s/lavender/
+[3] Team-420/android_kernel_xiaomi_lavender Github. (2020). Kernel releases for lavender.
+https://github.com/Team-420/android_kernel_xiaomi_lavender/releases
+[4] Kali Linux Documentation. (2025). Porting NetHunter Kernel Builder. https://www.kali.or
+g/docs/nethunter/porting-nethunter-kernel-builder/
+Figure 1: Esempio schermata NetHunter avviata su lavender
+
+Appendice: Checklist di troubleshooting rapido
+• Confirmare variante panel e flash kernel adatto prima di test camera/WiFi.
+• Usare logcat e dmesg per ogni boot loop e crash kernel.
+• Se monitor mode WiFi crasha: applicare script recupero modulo subito.
+• Aggiornare e documentare SELinux policy ad ogni rilascio.
+• Validare Magisk e root ad ogni build, fallback a KernelSU dove Magisk non
+supportato.
+
+
